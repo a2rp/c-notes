@@ -81,6 +81,8 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 029 - Read Operator Precedence Clearly](chapters/029-read-operator-precedence-clearly.md)
 - [Chapter 030 - Represent True and False](chapters/030-represent-true-and-false.md)
 
+### C decisions
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
