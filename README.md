@@ -203,6 +203,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 - [Chapter 105 - Build a Small C Console Project](chapters/105-build-a-small-c-console-project.md)
 
+### C tools and language features
+
+- [Chapter 106 - Work with Calendar Date and Time](chapters/106-work-with-calendar-date-and-time.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
