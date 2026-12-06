@@ -6,7 +6,7 @@
 
 **Core idea:** Open an existing file for reading, check each read operation's result, process data only after a successful read, and close the stream.
 
-| [Previous: Write Text to a File](077-write-text-to-a-file.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Write Text to a File](077-write-text-to-a-file.md) | [All chapters](../README.md) | [Next: Model Related Data with a Structure](079-model-related-data-with-a-structure.md) |
 | --- | :---: | --- |
 
 ## Read one line with `fgets`

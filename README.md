@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 78 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, and file handling.
+A beginner-friendly C study course with 86 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, and structured data.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -41,6 +41,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Memory and pointers | 060-064 | Addresses, pointers, pointer arithmetic, arrays through pointers, and pointer-to-pointer |
 | Functions | 065-075 | Function design, parameters, scope, declarations, math, recursion, and function pointers |
 | File handling | 076-078 | Open and close files, write text, read lines, and handle file errors |
+| Structures and related types | 079-086 | Structure records, nested members, arrays, pointers, unions, type aliases, and padding |
 
 ## Chapter index
 
@@ -151,6 +152,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 076 - Open and Close Files Safely](chapters/076-open-and-close-files-safely.md)
 - [Chapter 077 - Write Text to a File](chapters/077-write-text-to-a-file.md)
 - [Chapter 078 - Read Text from a File](chapters/078-read-text-from-a-file.md)
+
+### C structures and related types
+
+- [Chapter 079 - Model Related Data with a Structure](chapters/079-model-related-data-with-a-structure.md)
 
 ## License
 
