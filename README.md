@@ -180,6 +180,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 090 - Access Allocated Memory Safely](chapters/090-access-allocated-memory-safely.md)
 - [Chapter 091 - Resize an Allocation Carefully](chapters/091-resize-an-allocation-carefully.md)
 - [Chapter 092 - Release Memory When Finished](chapters/092-release-memory-when-finished.md)
+- [Chapter 093 - Store Structures in Dynamic Memory](chapters/093-store-structures-in-dynamic-memory.md)
 
 ## License
 
