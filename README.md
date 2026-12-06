@@ -94,6 +94,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C loops
 
 - [Chapter 039 - Select a Named Option with `switch`](chapters/039-select-a-named-option-with-switch.md)
+- [Chapter 040 - Repeat a Task with `while`](chapters/040-repeat-a-task-with-while.md)
 
 ## License
 
