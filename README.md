@@ -206,6 +206,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C tools and language features
 
 - [Chapter 106 - Work with Calendar Date and Time](chapters/106-work-with-calendar-date-and-time.md)
+- [Chapter 107 - Generate Pseudo-Random Numbers](chapters/107-generate-pseudo-random-numbers.md)
 
 ## License
 
