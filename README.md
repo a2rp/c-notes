@@ -104,6 +104,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C arrays
 
 - [Chapter 046 - Stop or Skip a Loop Iteration](chapters/046-stop-or-skip-a-loop-iteration.md)
+- [Chapter 047 - Store Several Values in an Array](chapters/047-store-several-values-in-an-array.md)
 
 ## License
 
