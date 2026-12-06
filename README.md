@@ -107,6 +107,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 047 - Store Several Values in an Array](chapters/047-store-several-values-in-an-array.md)
 - [Chapter 048 - Find an Array's Element Count](chapters/048-find-an-arrays-element-count.md)
 - [Chapter 049 - Visit Array Elements with a Loop](chapters/049-visit-array-elements-with-a-loop.md)
+- [Chapter 050 - Use Arrays in Practical Summaries](chapters/050-use-arrays-in-practical-summaries.md)
 
 ## License
 
