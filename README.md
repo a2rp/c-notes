@@ -48,6 +48,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 002 - Understand What C Is](chapters/002-understand-what-c-is.md)
 - [Chapter 003 - Set Up a C Compiler](chapters/003-set-up-a-c-compiler.md)
 - [Chapter 004 - Read and Write Basic C Syntax](chapters/004-read-and-write-basic-c-syntax.md)
+- [Chapter 005 - Organize Instructions as C Statements](chapters/005-organize-instructions-as-c-statements.md)
 
 ## License
 
