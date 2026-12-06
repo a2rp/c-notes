@@ -159,6 +159,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 080 - Practice Modeling a Structure](chapters/080-practice-modeling-a-structure.md)
 - [Chapter 081 - Nest Structures to Describe Related Details](chapters/081-nest-structures-to-describe-related-details.md)
 - [Chapter 082 - Store Records in an Array of Structures](chapters/082-store-records-in-an-array-of-structures.md)
+- [Chapter 083 - Access a Structure Through a Pointer](chapters/083-access-a-structure-through-a-pointer.md)
 
 ## License
 
