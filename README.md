@@ -56,6 +56,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 010 - Format Values for Output](chapters/010-format-values-for-output.md)
 - [Chapter 011 - Update a Variable's Value](chapters/011-update-a-variables-value.md)
 - [Chapter 012 - Declare Several Related Variables](chapters/012-declare-several-related-variables.md)
+- [Chapter 013 - Choose Clear C Variable Names](chapters/013-choose-clear-c-variable-names.md)
 
 ## License
 
