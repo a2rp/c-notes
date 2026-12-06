@@ -84,6 +84,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C decisions
 
 - [Chapter 032 - Make a Decision with `if`](chapters/032-make-a-decision-with-if.md)
+- [Chapter 033 - Add an Alternative with `else`](chapters/033-add-an-alternative-with-else.md)
 
 ## License
 
