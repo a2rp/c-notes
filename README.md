@@ -115,6 +115,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 052 - Store Text in a Character Array](chapters/052-store-text-in-a-character-array.md)
 - [Chapter 053 - End a C String with the Null Character](chapters/053-end-a-c-string-with-the-null-character.md)
 - [Chapter 054 - Visit String Characters with a Loop](chapters/054-visit-string-characters-with-a-loop.md)
+- [Chapter 055 - Write Special Characters in Strings](chapters/055-write-special-characters-in-strings.md)
 
 ## License
 
