@@ -6,7 +6,7 @@
 
 **Core idea:** Undefined behavior means the C standard imposes no requirements on what happens. Avoid it by keeping operations in range, respecting object lifetimes and bounds, and writing expressions whose evaluation order is clear.
 
-| [Previous: Understand Integer Promotions and Conversions](130-understand-integer-promotions-and-conversions.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Understand Integer Promotions and Conversions](130-understand-integer-promotions-and-conversions.md) | [All chapters](../README.md) | [Next: Inspect Bit-fields and Object Alignment](132-inspect-bit-fields-and-object-alignment.md) |
 | --- | :---: | --- |
 
 ## Sequencing and side effects
