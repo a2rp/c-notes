@@ -142,6 +142,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 071 - Calculate with Standard Math Functions](chapters/071-calculate-with-standard-math-functions.md)
 - [Chapter 072 - Give Small Functions an Inline Hint](chapters/072-give-small-functions-an-inline-hint.md)
 - [Chapter 073 - Solve Problems with Recursion](chapters/073-solve-problems-with-recursion.md)
+- [Chapter 074 - Pass Functions with Function Pointers](chapters/074-pass-functions-with-function-pointers.md)
 
 ## License
 
