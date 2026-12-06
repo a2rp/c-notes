@@ -1,0 +1,51 @@
+# C Notes
+
+A beginner-friendly C study course with 64 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, and pointers.
+
+Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
+
+## Start here
+
+Begin with [Chapter 001 - Follow a Practical Path into C](chapters/001-follow-a-practical-path-into-c.md). The lessons assume basic computer use but no previous C experience. Chapter 003 explains how to set up a compiler and build a program.
+
+## How to study
+
+1. Read the core idea and prerequisites at the top of each chapter.
+2. Type each example into a `.c` file and predict its output before compiling it.
+3. Change values and test normal, boundary, and invalid inputs.
+4. Try the review questions, exercises, and coding challenge before reading their solutions.
+5. Use each chapter's Previous and Next links to keep your place.
+6. Compile with warnings enabled. Fix warnings and understand them instead of hiding them.
+
+The examples use standard C and aim to be portable. Compiler commands and available features can differ by operating system. Memory and pointer examples require particular care: only access objects while they are alive and within their valid bounds.
+
+## Build and run a program
+
+Chapter 003 explains compiler setup. If GCC or Clang is installed, a basic local build can look like this:
+
+```sh
+cc -std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow main.c -o main
+./main
+```
+
+On Windows, the output executable is commonly run as `main.exe`. These are local learning commands. A compiler must be installed and available on your terminal's `PATH`.
+
+## Learning path
+
+| Stage | Chapters | Focus |
+| --- | --- | --- |
+| Foundations | 001-014 | Course path, C basics, setup, syntax, output, comments, and variables |
+| Types and expressions | 015-031 | Data types, characters, numbers, constants, operators, and Boolean expressions |
+| Decisions and repetition | 032-046 | Conditions, `switch`, loops, nested loops, `break`, and `continue` |
+| Arrays, strings, and input | 047-059 | Arrays, strings, string functions, character checks, and user input |
+| Memory and pointers | 060-064 | Addresses, pointers, pointer arithmetic, arrays through pointers, and pointer-to-pointer |
+
+## Chapter index
+
+### C foundations
+
+- [Chapter 001 - Follow a Practical Path into C](chapters/001-follow-a-practical-path-into-c.md)
+
+## License
+
+These notes are available under the [MIT License](LICENSE).
