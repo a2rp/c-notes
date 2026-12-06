@@ -227,6 +227,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 122 - Store Keyed Values in a Hash Table](chapters/122-store-keyed-values-in-a-hash-table.md)
 - [Chapter 123 - Compare Algorithm Costs with Big O](chapters/123-compare-algorithm-costs-with-big-o.md)
 - [Chapter 124 - Practice with Original C Examples](chapters/124-practice-with-original-c-examples.md)
+- [Chapter 125 - Find C Features in the Quick Reference](chapters/125-find-c-features-in-the-quick-reference.md)
 
 ## License
 
