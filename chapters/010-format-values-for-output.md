@@ -6,7 +6,7 @@
 
 **Core idea:** A `printf` format string controls how values appear. Use a conversion specifier that matches each argument, and add width or precision when a readable layout needs it.
 
-| [Previous: Store Data in C Variables](009-store-data-in-c-variables.md) | [All chapters](../README.md) | [Next: Change Variable Values](011-change-variable-values.md) |
+| [Previous: Store Data in C Variables](009-store-data-in-c-variables.md) | [All chapters](../README.md) | [Next: Update a Variable's Value](011-update-a-variables-value.md) |
 | --- | :---: | ---: |
 
 ## Format values with conversion specifiers
@@ -121,5 +121,5 @@ Accuracy:    93.5%
 
 The `%.1f` rounds the displayed value to one decimal digit, and `%%` writes the percent sign.
 
-| [Previous: Store Data in C Variables](009-store-data-in-c-variables.md) | [All chapters](../README.md) | [Next: Change Variable Values](011-change-variable-values.md) |
+| [Previous: Store Data in C Variables](009-store-data-in-c-variables.md) | [All chapters](../README.md) | [Next: Update a Variable's Value](011-update-a-variables-value.md) |
 | --- | :---: | ---: |

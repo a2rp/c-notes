@@ -80,6 +80,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 028 - Combine Conditions with Logical Operators](chapters/028-combine-conditions-with-logical-operators.md)
 - [Chapter 029 - Read Operator Precedence Clearly](chapters/029-read-operator-precedence-clearly.md)
 - [Chapter 030 - Represent True and False](chapters/030-represent-true-and-false.md)
+- [Chapter 031 - Use Boolean Values in Everyday Logic](chapters/031-use-boolean-values-in-everyday-logic.md)
 
 ### C decisions
 
@@ -90,28 +91,28 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 036 - Check a Decision Inside Another Decision](chapters/036-check-a-decision-inside-another-decision.md)
 - [Chapter 037 - Combine Decision Rules with Logic](chapters/037-combine-decision-rules-with-logic.md)
 - [Chapter 038 - Apply Decisions to Everyday Rules](chapters/038-apply-decisions-to-everyday-rules.md)
+- [Chapter 039 - Select a Named Option with `switch`](chapters/039-select-a-named-option-with-switch.md)
 
 ### C loops
 
-- [Chapter 039 - Select a Named Option with `switch`](chapters/039-select-a-named-option-with-switch.md)
 - [Chapter 040 - Repeat a Task with `while`](chapters/040-repeat-a-task-with-while.md)
 - [Chapter 041 - Run a Loop Body Before Checking](chapters/041-run-a-loop-body-before-checking.md)
 - [Chapter 042 - Use a Loop for a Practical Process](chapters/042-use-a-loop-for-a-practical-process.md)
 - [Chapter 043 - Repeat a Counted Task with `for`](chapters/043-repeat-a-counted-task-with-for.md)
 - [Chapter 044 - Place Loops Inside Other Loops](chapters/044-place-loops-inside-other-loops.md)
 - [Chapter 045 - Apply Loops to Practical Counts](chapters/045-apply-loops-to-practical-counts.md)
+- [Chapter 046 - Stop or Skip a Loop Iteration](chapters/046-stop-or-skip-a-loop-iteration.md)
 
 ### C arrays
 
-- [Chapter 046 - Stop or Skip a Loop Iteration](chapters/046-stop-or-skip-a-loop-iteration.md)
 - [Chapter 047 - Store Several Values in an Array](chapters/047-store-several-values-in-an-array.md)
 - [Chapter 048 - Find an Array's Element Count](chapters/048-find-an-arrays-element-count.md)
 - [Chapter 049 - Visit Array Elements with a Loop](chapters/049-visit-array-elements-with-a-loop.md)
 - [Chapter 050 - Use Arrays in Practical Summaries](chapters/050-use-arrays-in-practical-summaries.md)
+- [Chapter 051 - Arrange Data in a Two-Dimensional Array](chapters/051-arrange-data-in-a-two-dimensional-array.md)
 
 ### C strings and input
 
-- [Chapter 051 - Arrange Data in a Two-Dimensional Array](chapters/051-arrange-data-in-a-two-dimensional-array.md)
 - [Chapter 052 - Store Text in a Character Array](chapters/052-store-text-in-a-character-array.md)
 - [Chapter 053 - End a C String with the Null Character](chapters/053-end-a-c-string-with-the-null-character.md)
 - [Chapter 054 - Visit String Characters with a Loop](chapters/054-visit-string-characters-with-a-loop.md)
@@ -119,10 +120,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 056 - Use Standard String Functions](chapters/056-use-standard-string-functions.md)
 - [Chapter 057 - Classify and Convert Characters](chapters/057-classify-and-convert-characters.md)
 - [Chapter 058 - Store Several Strings in an Array](chapters/058-store-several-strings-in-an-array.md)
+- [Chapter 059 - Read and Validate User Input](chapters/059-read-and-validate-user-input.md)
 
 ### C memory and pointers
 
-- [Chapter 059 - Read and Validate User Input](chapters/059-read-and-validate-user-input.md)
 - [Chapter 060 - Inspect a Value's Memory Address](chapters/060-inspect-a-values-memory-address.md)
 - [Chapter 061 - Store and Use an Address with a Pointer](chapters/061-store-and-use-an-address-with-a-pointer.md)
 - [Chapter 062 - Connect Pointers to Array Elements](chapters/062-connect-pointers-to-array-elements.md)

@@ -94,9 +94,9 @@ The resulting string contains a space between the words because the first litera
 
 ## Solved exercises
 
-1. **Print `A` and `B` on separate lines.** `printf("A\\nB\\n");` in source, with each `\\n` representing the `\n` escape.
-2. **Print the text `Use "quotes"`.** `printf("Use \\\"quotes\\\"\\n");`.
-3. **Print a Windows-style path.** Use a doubled backslash between each component, such as `"C:\\\\temp\\\\file.txt"` in the C source.
+1. **Print `A` and `B` on separate lines.** `printf("A\nB\n");`.
+2. **Print the text `Use "quotes"`.** `printf("Use \"quotes\"\n");`.
+3. **Print a Windows-style path.** Use a doubled backslash between each component, such as `"C:\\temp\\file.txt"` in the C source.
 4. **Does `\\` produce one visible slash or two?** It produces one visible backslash.
 5. **How do you ensure two adjacent string literals have a space between words?** Put a space at the end of the first literal or at the start of the second.
 
