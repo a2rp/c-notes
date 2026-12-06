@@ -6,7 +6,7 @@
 
 **Core idea:** Signals notify a program about events such as an interrupt. Signal handlers have strict limits. `setjmp` and `longjmp` can transfer control non-locally, but can bypass normal cleanup and should be used sparingly.
 
-| [Previous: Coordinate Shared Values with C Atomics](136-coordinate-shared-values-with-c-atomics.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Coordinate Shared Values with C Atomics](136-coordinate-shared-values-with-c-atomics.md) | [All chapters](../README.md) | [Next: Use Essential C Library Utilities Safely](138-use-essential-c-library-utilities-safely.md) |
 | --- | :---: | --- |
 
 ## A signal handler should do very little
