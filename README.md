@@ -225,6 +225,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 120 - Insert, Search, and Remove Linked List Nodes](chapters/120-insert-search-and-remove-linked-list-nodes.md)
 - [Chapter 121 - Organize Values in a Binary Search Tree](chapters/121-organize-values-in-a-binary-search-tree.md)
 - [Chapter 122 - Store Keyed Values in a Hash Table](chapters/122-store-keyed-values-in-a-hash-table.md)
+- [Chapter 123 - Compare Algorithm Costs with Big O](chapters/123-compare-algorithm-costs-with-big-o.md)
 
 ## License
 
