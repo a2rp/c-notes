@@ -6,7 +6,7 @@
 
 **Core idea:** Headers publish declarations that multiple source files can use. Linkage determines whether a name refers to the same entity across files or only within one file.
 
-| [Previous: Understand Compilation and Linking](127-understand-compilation-and-linking.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Understand Compilation and Linking](127-understand-compilation-and-linking.md) | [All chapters](../README.md) | [Next: Use C Type Qualifiers Correctly](129-use-c-type-qualifiers-correctly.md) |
 | --- | :---: | --- |
 
 ## Declarations and definitions
