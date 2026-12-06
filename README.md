@@ -30,25 +30,6 @@ cc -std=c17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow main.c -o main
 
 On Windows, the output executable is commonly run as `main.exe`. These are local learning commands. A compiler must be installed and available on your terminal's `PATH`.
 
-## Learning path
-
-| Stage | Chapters | Focus |
-| --- | --- | --- |
-| Foundations | 001-014 | Course path, C basics, setup, syntax, output, comments, and variables |
-| Types and expressions | 015-031 | Data types, characters, numbers, constants, operators, and Boolean expressions |
-| Decisions and repetition | 032-046 | Conditions, `switch`, loops, nested loops, `break`, and `continue` |
-| Arrays, strings, and input | 047-059 | Arrays, strings, string functions, character checks, and user input |
-| Memory and pointers | 060-064 | Addresses, pointers, pointer arithmetic, arrays through pointers, and pointer-to-pointer |
-| Functions | 065-075 | Function design, parameters, scope, declarations, math, recursion, and function pointers |
-| File handling | 076-078 | Open and close files, write text, read lines, and handle file errors |
-| Structures and related types | 079-086 | Structure records, nested members, arrays, pointers, unions, type aliases, and padding |
-| Enumerations | 087 | Name a fixed set of related choices with `enum` |
-| Memory management | 088-095 | Allocate, use, resize, and release dynamic memory safely |
-| Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
-| Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
-| Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
-| C standards and advanced language topics | 126-139 | Choose a standard, build programs, manage shared state, use library utilities, and verify code quality |
-
 ## Chapter index
 
 ### C foundations
