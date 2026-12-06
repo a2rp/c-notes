@@ -6,7 +6,7 @@
 
 **Core idea:** An enumeration defines named integer constants for a related set of choices. Names make state and options easier to read than unexplained numeric values.
 
-| [Previous: Understand Structure Memory Padding](086-understand-structure-memory-padding.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Understand Structure Memory Padding](086-understand-structure-memory-padding.md) | [All chapters](../README.md) | [Next: Manage Memory During a Program](088-manage-memory-during-a-program.md) |
 | --- | :---: | --- |
 
 ## Define named choices with `enum`

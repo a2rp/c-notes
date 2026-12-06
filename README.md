@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 87 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, and structured data.
+A beginner-friendly C study course with 125 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, and algorithms.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -43,6 +43,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | File handling | 076-078 | Open and close files, write text, read lines, and handle file errors |
 | Structures and related types | 079-086 | Structure records, nested members, arrays, pointers, unions, type aliases, and padding |
 | Enumerations | 087 | Name a fixed set of related choices with `enum` |
+| Memory management | 088-095 | Allocate, use, resize, and release dynamic memory safely |
+| Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
+| Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
+| Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
 
 ## Chapter index
 
@@ -168,6 +172,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C enumerations
 
 - [Chapter 087 - Name Program Choices with an Enumeration](chapters/087-name-program-choices-with-an-enumeration.md)
+
+### C memory management
+
+- [Chapter 088 - Manage Memory During a Program](chapters/088-manage-memory-during-a-program.md)
 
 ## License
 
