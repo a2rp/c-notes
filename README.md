@@ -189,6 +189,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 096 - Recognize Common C Program Errors](chapters/096-recognize-common-c-program-errors.md)
 - [Chapter 097 - Debug a C Program Step by Step](chapters/097-debug-a-c-program-step-by-step.md)
 - [Chapter 098 - Use Null Pointers Intentionally](chapters/098-use-null-pointers-intentionally.md)
+- [Chapter 099 - Report and Handle C Errors](chapters/099-report-and-handle-c-errors.md)
 
 ## License
 
