@@ -6,7 +6,7 @@
 
 **Core idea:** Standard library utilities save time, but each function has a contract. Check return values, handle truncation and conversion errors, and write comparators that cannot overflow.
 
-| [Previous: Handle Signals and Non-local Jumps Carefully](137-handle-signals-and-non-local-jumps-carefully.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Handle Signals and Non-local Jumps Carefully](137-handle-signals-and-non-local-jumps-carefully.md) | [All chapters](../README.md) | [Next: Build and Verify C Programs with Quality Tools](139-build-and-verify-c-programs-with-quality-tools.md) |
 | --- | :---: | --- |
 
 ## Parse numbers with `strtol`

@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 138 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
+A beginner-friendly C study course with 139 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -47,7 +47,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
 | Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
 | Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
-| C standards and advanced language topics | 126-138 | Choose a standard, build programs, manage shared state, handle signals, and use key library utilities |
+| C standards and advanced language topics | 126-139 | Choose a standard, build programs, manage shared state, use library utilities, and verify code quality |
 
 ## Chapter index
 
@@ -245,6 +245,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 136 - Coordinate Shared Values with C Atomics](chapters/136-coordinate-shared-values-with-c-atomics.md)
 - [Chapter 137 - Handle Signals and Non-local Jumps Carefully](chapters/137-handle-signals-and-non-local-jumps-carefully.md)
 - [Chapter 138 - Use Essential C Library Utilities Safely](chapters/138-use-essential-c-library-utilities-safely.md)
+- [Chapter 139 - Build and Verify C Programs with Quality Tools](chapters/139-build-and-verify-c-programs-with-quality-tools.md)
 
 ## License
 
