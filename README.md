@@ -161,6 +161,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 082 - Store Records in an Array of Structures](chapters/082-store-records-in-an-array-of-structures.md)
 - [Chapter 083 - Access a Structure Through a Pointer](chapters/083-access-a-structure-through-a-pointer.md)
 - [Chapter 084 - Share Storage with a Union](chapters/084-share-storage-with-a-union.md)
+- [Chapter 085 - Give Types a Clear Alias with `typedef`](chapters/085-give-types-a-clear-alias-with-typedef.md)
 
 ## License
 
