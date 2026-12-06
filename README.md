@@ -195,6 +195,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C problem solving
 
 - [Chapter 101 - Solve Problems with a Clear Process](chapters/101-solve-problems-with-a-clear-process.md)
+- [Chapter 102 - Turn a Problem into a Logic Plan](chapters/102-turn-a-problem-into-a-logic-plan.md)
 
 ## License
 
