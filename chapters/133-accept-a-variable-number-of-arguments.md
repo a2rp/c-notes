@@ -6,7 +6,7 @@
 
 **Core idea:** Variadic functions accept a fixed set of parameters followed by a variable number of arguments. The function must have another reliable way to know how many arguments exist and what types to read.
 
-| [Previous: Inspect Bit-fields and Object Alignment](132-inspect-bit-fields-and-object-alignment.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Inspect Bit-fields and Object Alignment](132-inspect-bit-fields-and-object-alignment.md) | [All chapters](../README.md) | [Next: Initialize Objects with Designators and Compound Literals](134-initialize-objects-with-designators-and-compound-literals.md) |
 | --- | :---: | --- |
 
 ## Read arguments with `stdarg.h`
