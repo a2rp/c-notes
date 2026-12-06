@@ -65,6 +65,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 016 - Store One Character at a Time](chapters/016-store-one-character-at-a-time.md)
 - [Chapter 017 - Work with Whole Numbers](chapters/017-work-with-whole-numbers.md)
 - [Chapter 018 - Store Decimal Measurements](chapters/018-store-decimal-measurements.md)
+- [Chapter 019 - Inspect Type Sizes](chapters/019-inspect-type-sizes.md)
 
 ## License
 
