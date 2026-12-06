@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 86 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, and structured data.
+A beginner-friendly C study course with 87 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, and structured data.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -42,6 +42,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Functions | 065-075 | Function design, parameters, scope, declarations, math, recursion, and function pointers |
 | File handling | 076-078 | Open and close files, write text, read lines, and handle file errors |
 | Structures and related types | 079-086 | Structure records, nested members, arrays, pointers, unions, type aliases, and padding |
+| Enumerations | 087 | Name a fixed set of related choices with `enum` |
 
 ## Chapter index
 
@@ -163,6 +164,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 084 - Share Storage with a Union](chapters/084-share-storage-with-a-union.md)
 - [Chapter 085 - Give Types a Clear Alias with `typedef`](chapters/085-give-types-a-clear-alias-with-typedef.md)
 - [Chapter 086 - Understand Structure Memory Padding](chapters/086-understand-structure-memory-padding.md)
+
+### C enumerations
+
+- [Chapter 087 - Name Program Choices with an Enumeration](chapters/087-name-program-choices-with-an-enumeration.md)
 
 ## License
 

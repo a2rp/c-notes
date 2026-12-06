@@ -6,7 +6,7 @@
 
 **Core idea:** A structure may contain padding bytes between members or after its final member so each object can meet the implementation's alignment requirements.
 
-| [Previous: Give Types a Clear Alias with `typedef`](085-give-types-a-clear-alias-with-typedef.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Give Types a Clear Alias with `typedef`](085-give-types-a-clear-alias-with-typedef.md) | [All chapters](../README.md) | [Next: Name Program Choices with an Enumeration](087-name-program-choices-with-an-enumeration.md) |
 | --- | :---: | --- |
 
 ## Members have size and alignment requirements
