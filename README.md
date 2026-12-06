@@ -109,6 +109,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 049 - Visit Array Elements with a Loop](chapters/049-visit-array-elements-with-a-loop.md)
 - [Chapter 050 - Use Arrays in Practical Summaries](chapters/050-use-arrays-in-practical-summaries.md)
 
+### C strings and input
+
+- [Chapter 051 - Arrange Data in a Two-Dimensional Array](chapters/051-arrange-data-in-a-two-dimensional-array.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
