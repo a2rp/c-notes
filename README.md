@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 75 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, and reusable functions.
+A beginner-friendly C study course with 78 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, and file handling.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -40,6 +40,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Arrays, strings, and input | 047-059 | Arrays, strings, string functions, character checks, and user input |
 | Memory and pointers | 060-064 | Addresses, pointers, pointer arithmetic, arrays through pointers, and pointer-to-pointer |
 | Functions | 065-075 | Function design, parameters, scope, declarations, math, recursion, and function pointers |
+| File handling | 076-078 | Open and close files, write text, read lines, and handle file errors |
 
 ## Chapter index
 
@@ -144,6 +145,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 073 - Solve Problems with Recursion](chapters/073-solve-problems-with-recursion.md)
 - [Chapter 074 - Pass Functions with Function Pointers](chapters/074-pass-functions-with-function-pointers.md)
 - [Chapter 075 - Build Callbacks with Function Pointers](chapters/075-build-callbacks-with-function-pointers.md)
+
+### C file handling
+
+- [Chapter 076 - Open and Close Files Safely](chapters/076-open-and-close-files-safely.md)
 
 ## License
 

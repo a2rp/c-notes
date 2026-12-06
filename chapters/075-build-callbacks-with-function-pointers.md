@@ -6,7 +6,7 @@
 
 **Core idea:** A callback is a function a program passes to another function so that it can be called later at a chosen point in that process.
 
-| [Previous: Pass Functions with Function Pointers](074-pass-functions-with-function-pointers.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Pass Functions with Function Pointers](074-pass-functions-with-function-pointers.md) | [All chapters](../README.md) | [Next: Open and Close Files Safely](076-open-and-close-files-safely.md) |
 | --- | :---: | --- |
 
 ## A callback lets a caller choose behavior
