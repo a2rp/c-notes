@@ -120,6 +120,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 057 - Classify and Convert Characters](chapters/057-classify-and-convert-characters.md)
 - [Chapter 058 - Store Several Strings in an Array](chapters/058-store-several-strings-in-an-array.md)
 
+### C memory and pointers
+
+- [Chapter 059 - Read and Validate User Input](chapters/059-read-and-validate-user-input.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
