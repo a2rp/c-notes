@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 135 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
+A beginner-friendly C study course with 136 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -47,7 +47,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
 | Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
 | Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
-| C standards and advanced language topics | 126-135 | Choose a standard, build programs, reason about expressions, initialize objects, and allocate flexible records |
+| C standards and advanced language topics | 126-136 | Choose a standard, build programs, initialize objects, manage flexible records, and coordinate shared state |
 
 ## Chapter index
 
@@ -242,6 +242,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 133 - Accept a Variable Number of Arguments](chapters/133-accept-a-variable-number-of-arguments.md)
 - [Chapter 134 - Initialize Objects with Designators and Compound Literals](chapters/134-initialize-objects-with-designators-and-compound-literals.md)
 - [Chapter 135 - Store Variable-Length Data in a Flexible Array Member](chapters/135-store-variable-length-data-in-a-flexible-array-member.md)
+- [Chapter 136 - Coordinate Shared Values with C Atomics](chapters/136-coordinate-shared-values-with-c-atomics.md)
 
 ## License
 

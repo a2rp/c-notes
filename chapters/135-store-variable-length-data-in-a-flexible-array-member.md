@@ -6,7 +6,7 @@
 
 **Core idea:** A flexible array member lets a structure header and a variable number of trailing elements live in one allocation. The program must calculate the total allocation size safely and keep the structure's lifetime under control.
 
-| [Previous: Initialize Objects with Designators and Compound Literals](134-initialize-objects-with-designators-and-compound-literals.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Initialize Objects with Designators and Compound Literals](134-initialize-objects-with-designators-and-compound-literals.md) | [All chapters](../README.md) | [Next: Coordinate Shared Values with C Atomics](136-coordinate-shared-values-with-c-atomics.md) |
 | --- | :---: | --- |
 
 ## Declare a flexible array member
