@@ -91,6 +91,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 037 - Combine Decision Rules with Logic](chapters/037-combine-decision-rules-with-logic.md)
 - [Chapter 038 - Apply Decisions to Everyday Rules](chapters/038-apply-decisions-to-everyday-rules.md)
 
+### C loops
+
+- [Chapter 039 - Select a Named Option with `switch`](chapters/039-select-a-named-option-with-switch.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
