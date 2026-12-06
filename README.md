@@ -73,6 +73,8 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 ### C operators and Boolean logic
 
+- [Chapter 024 - Use Operators to Build Expressions](chapters/024-use-operators-to-build-expressions.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
