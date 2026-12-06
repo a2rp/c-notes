@@ -210,6 +210,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 108 - Use Macros for Compile-Time Substitution](chapters/108-use-macros-for-compile-time-substitution.md)
 - [Chapter 109 - Organize a C Program into Source Files](chapters/109-organize-a-c-program-into-source-files.md)
 - [Chapter 110 - Understand C Storage Classes](chapters/110-understand-c-storage-classes.md)
+- [Chapter 111 - Use Bitwise Operators on Integer Bits](chapters/111-use-bitwise-operators-on-integer-bits.md)
 
 ## License
 
