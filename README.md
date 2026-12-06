@@ -178,6 +178,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 088 - Manage Memory During a Program](chapters/088-manage-memory-during-a-program.md)
 - [Chapter 089 - Allocate Memory for Runtime Data](chapters/089-allocate-memory-for-runtime-data.md)
 - [Chapter 090 - Access Allocated Memory Safely](chapters/090-access-allocated-memory-safely.md)
+- [Chapter 091 - Resize an Allocation Carefully](chapters/091-resize-an-allocation-carefully.md)
 
 ## License
 
