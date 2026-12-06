@@ -99,6 +99,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 042 - Use a Loop for a Practical Process](chapters/042-use-a-loop-for-a-practical-process.md)
 - [Chapter 043 - Repeat a Counted Task with `for`](chapters/043-repeat-a-counted-task-with-for.md)
 - [Chapter 044 - Place Loops Inside Other Loops](chapters/044-place-loops-inside-other-loops.md)
+- [Chapter 045 - Apply Loops to Practical Counts](chapters/045-apply-loops-to-practical-counts.md)
 
 ## License
 
