@@ -212,6 +212,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 110 - Understand C Storage Classes](chapters/110-understand-c-storage-classes.md)
 - [Chapter 111 - Use Bitwise Operators on Integer Bits](chapters/111-use-bitwise-operators-on-integer-bits.md)
 - [Chapter 112 - Choose Fixed-Width Integer Types](chapters/112-choose-fixed-width-integer-types.md)
+- [Chapter 113 - Read Command-Line Arguments](chapters/113-read-command-line-arguments.md)
 
 ## License
 
