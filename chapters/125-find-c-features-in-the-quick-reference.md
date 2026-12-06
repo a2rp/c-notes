@@ -6,7 +6,7 @@
 
 **Core idea:** A quick reference is a map, not a replacement for learning each feature's rules. Check the function contract, type range, and failure behavior before using a feature in a real program.
 
-| [Previous: Practice with Original C Examples](124-practice-with-original-c-examples.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Practice with Original C Examples](124-practice-with-original-c-examples.md) | [All chapters](../README.md) | [Next: Choose a C Standard and Write Portable Code](126-choose-a-c-standard-and-write-portable-code.md) |
 | --- | :---: | --- |
 
 ## Program structure

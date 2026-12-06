@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 125 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, and algorithms.
+A beginner-friendly C study course with 126 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -47,6 +47,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
 | Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
 | Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
+| C standards and portability | 126 | Choose a language standard and write portable programs |
 
 ## Chapter index
 
@@ -228,6 +229,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 123 - Compare Algorithm Costs with Big O](chapters/123-compare-algorithm-costs-with-big-o.md)
 - [Chapter 124 - Practice with Original C Examples](chapters/124-practice-with-original-c-examples.md)
 - [Chapter 125 - Find C Features in the Quick Reference](chapters/125-find-c-features-in-the-quick-reference.md)
+
+### C standards and portability
+
+- [Chapter 126 - Choose a C Standard and Write Portable Code](chapters/126-choose-a-c-standard-and-write-portable-code.md)
 
 ## License
 
