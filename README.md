@@ -134,6 +134,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C functions
 
 - [Chapter 065 - Give a Task a Reusable Function](chapters/065-give-a-task-a-reusable-function.md)
+- [Chapter 066 - Pass Information to a Function](chapters/066-pass-information-to-a-function.md)
 
 ## License
 
