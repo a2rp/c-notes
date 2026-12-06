@@ -65,4 +65,46 @@ Avoid defining a non-`static` global variable in a header. Including that header
 
 ## Solved coding challenge: a small counter module
 
-`counter.h` declares `void counter_add(int amount);` and `int counter_value(void);`. `counter.c` defines a file-scope `static int value;` and both public functions. `main.c` includes the header, adds 3, and prints the returned value. Build with `cc -std=c17 main.c counter.c -o counter`. The output is `3`; the mutable storage stays private, while callers use the declared interface.
+`counter.h` declares the public functions:
+
+```c
+#ifndef COUNTER_H
+#define COUNTER_H
+void counter_add(int amount);
+int counter_value(void);
+#endif
+```
+
+`counter.c` owns the private state and defines the interface:
+
+```c
+#include "counter.h"
+
+static int value;
+
+void counter_add(int amount)
+{
+    value += amount;
+}
+
+int counter_value(void)
+{
+    return value;
+}
+```
+
+`main.c` uses only the header:
+
+```c
+#include <stdio.h>
+#include "counter.h"
+
+int main(void)
+{
+    counter_add(3);
+    printf("%d\n", counter_value());
+    return 0;
+}
+```
+
+Build with `cc -std=c17 -Wall -Wextra -Wpedantic main.c counter.c -o counter`. The output is `3`; the mutable storage stays private, while callers use the declared interface.
