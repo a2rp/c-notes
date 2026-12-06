@@ -6,7 +6,7 @@
 
 **Core idea:** Bit-fields can express small integer fields inside a structure, while alignment controls where objects may be stored. Their exact layout is implementation-defined, so do not treat a structure's memory bytes as a portable file format.
 
-| [Previous: Avoid Undefined Behavior and Unsequenced Operations](131-avoid-undefined-behavior-and-unsequenced-operations.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Avoid Undefined Behavior and Unsequenced Operations](131-avoid-undefined-behavior-and-unsequenced-operations.md) | [All chapters](../README.md) | [Next: Accept a Variable Number of Arguments](133-accept-a-variable-number-of-arguments.md) |
 | --- | :---: | --- |
 
 ## Declare and use bit-fields
