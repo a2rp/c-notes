@@ -199,6 +199,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 103 - Handle Errors and Edge Cases in a Solution](chapters/103-handle-errors-and-edge-cases-in-a-solution.md)
 - [Chapter 104 - Test a C Solution with Planned Cases](chapters/104-test-a-c-solution-with-planned-cases.md)
 
+### C projects
+
+- [Chapter 105 - Build a Small C Console Project](chapters/105-build-a-small-c-console-project.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
