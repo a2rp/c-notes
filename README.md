@@ -123,6 +123,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C memory and pointers
 
 - [Chapter 059 - Read and Validate User Input](chapters/059-read-and-validate-user-input.md)
+- [Chapter 060 - Inspect a Value's Memory Address](chapters/060-inspect-a-values-memory-address.md)
 
 ## License
 
