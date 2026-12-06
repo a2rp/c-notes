@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 64 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, and pointers.
+A beginner-friendly C study course with 75 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, and reusable functions.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -39,6 +39,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Decisions and repetition | 032-046 | Conditions, `switch`, loops, nested loops, `break`, and `continue` |
 | Arrays, strings, and input | 047-059 | Arrays, strings, string functions, character checks, and user input |
 | Memory and pointers | 060-064 | Addresses, pointers, pointer arithmetic, arrays through pointers, and pointer-to-pointer |
+| Functions | 065-075 | Function design, parameters, scope, declarations, math, recursion, and function pointers |
 
 ## Chapter index
 
@@ -129,6 +130,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 062 - Connect Pointers to Array Elements](chapters/062-connect-pointers-to-array-elements.md)
 - [Chapter 063 - Move Through Elements with Pointer Arithmetic](chapters/063-move-through-elements-with-pointer-arithmetic.md)
 - [Chapter 064 - Point to a Pointer](chapters/064-point-to-a-pointer.md)
+
+### C functions
+
+- [Chapter 065 - Give a Task a Reusable Function](chapters/065-give-a-task-a-reusable-function.md)
 
 ## License
 

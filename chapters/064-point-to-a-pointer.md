@@ -6,8 +6,8 @@
 
 **Core idea:** A pointer can point to another pointer. A declaration such as `int **pointer_to_pointer` describes a pointer to a pointer to an `int`, and each `*` used in an expression follows one level.
 
-| [Previous: Move Through Elements with Pointer Arithmetic](063-move-through-elements-with-pointer-arithmetic.md) | [All chapters](../README.md) | [All chapters](../README.md) |
-| --- | :---: | ---: |
+| [Previous: Move Through Elements with Pointer Arithmetic](063-move-through-elements-with-pointer-arithmetic.md) | [All chapters](../README.md) | [Next: Give a Task a Reusable Function](065-give-a-task-a-reusable-function.md) |
+| --- | :---: | --- |
 
 ## Declare two pointer levels
 
