@@ -223,6 +223,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 118 - Process Items with a First-In, First-Out Queue](chapters/118-process-items-with-a-first-in-first-out-queue.md)
 - [Chapter 119 - Connect Data with a Linked List](chapters/119-connect-data-with-a-linked-list.md)
 - [Chapter 120 - Insert, Search, and Remove Linked List Nodes](chapters/120-insert-search-and-remove-linked-list-nodes.md)
+- [Chapter 121 - Organize Values in a Binary Search Tree](chapters/121-organize-values-in-a-binary-search-tree.md)
 
 ## License
 
