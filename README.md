@@ -127,6 +127,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 061 - Store and Use an Address with a Pointer](chapters/061-store-and-use-an-address-with-a-pointer.md)
 - [Chapter 062 - Connect Pointers to Array Elements](chapters/062-connect-pointers-to-array-elements.md)
 - [Chapter 063 - Move Through Elements with Pointer Arithmetic](chapters/063-move-through-elements-with-pointer-arithmetic.md)
+- [Chapter 064 - Point to a Pointer](chapters/064-point-to-a-pointer.md)
 
 ## License
 
