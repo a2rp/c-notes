@@ -187,6 +187,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C errors and debugging
 
 - [Chapter 096 - Recognize Common C Program Errors](chapters/096-recognize-common-c-program-errors.md)
+- [Chapter 097 - Debug a C Program Step by Step](chapters/097-debug-a-c-program-step-by-step.md)
 
 ## License
 
