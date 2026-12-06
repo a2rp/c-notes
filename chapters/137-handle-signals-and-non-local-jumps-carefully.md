@@ -87,4 +87,46 @@ Non-local jumps do not run ordinary cleanup code in skipped functions. They can 
 
 ## Solved coding challenge: request clean shutdown
 
-Create a `volatile sig_atomic_t shutdown_requested` flag, install a `SIGINT` handler that only assigns 1 to it, and have the main loop check the flag. When it becomes nonzero, close any open file and release allocated resources in ordinary control flow, then return success. The handler itself must not close the file or free memory. This pattern separates the asynchronous notification from safe cleanup.
+```c
+#include <signal.h>
+#include <stdio.h>
+#include <stdlib.h>
+
+static volatile sig_atomic_t shutdown_requested = 0;
+
+static void request_shutdown(int signal_number)
+{
+    (void)signal_number;
+    shutdown_requested = 1;
+}
+
+int main(void)
+{
+    FILE *file = fopen("session.log", "w");
+    if (file == NULL) return 1;
+
+    char *buffer = malloc(128);
+    if (buffer == NULL) {
+        fclose(file);
+        return 1;
+    }
+
+    if (signal(SIGINT, request_shutdown) == SIG_ERR) {
+        free(buffer);
+        fclose(file);
+        return 1;
+    }
+
+    while (!shutdown_requested) {
+        /* Perform a short unit of work, then check the flag again. */
+    }
+
+    fputs("Shutdown requested\n", file);
+    free(buffer);
+    if (fclose(file) != 0) return 1;
+    puts("Stopped cleanly.");
+    return 0;
+}
+```
+
+The handler only sets the flag. Once the loop ends, normal program flow writes the final log entry, releases the allocation, and closes the file. If a work loop can block for a long time, use an appropriate platform or I/O design so it can observe the shutdown request.
