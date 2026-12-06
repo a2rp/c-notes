@@ -87,6 +87,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 033 - Add an Alternative with `else`](chapters/033-add-an-alternative-with-else.md)
 - [Chapter 034 - Choose Among Ranges with `else if`](chapters/034-choose-among-ranges-with-else-if.md)
 - [Chapter 035 - Shorten a Simple Choice](chapters/035-shorten-a-simple-choice.md)
+- [Chapter 036 - Check a Decision Inside Another Decision](chapters/036-check-a-decision-inside-another-decision.md)
 
 ## License
 
