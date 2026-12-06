@@ -97,6 +97,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 040 - Repeat a Task with `while`](chapters/040-repeat-a-task-with-while.md)
 - [Chapter 041 - Run a Loop Body Before Checking](chapters/041-run-a-loop-body-before-checking.md)
 - [Chapter 042 - Use a Loop for a Practical Process](chapters/042-use-a-loop-for-a-practical-process.md)
+- [Chapter 043 - Repeat a Counted Task with `for`](chapters/043-repeat-a-counted-task-with-for.md)
 
 ## License
 
