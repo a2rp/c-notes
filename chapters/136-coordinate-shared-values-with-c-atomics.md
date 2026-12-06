@@ -6,7 +6,7 @@
 
 **Core idea:** C atomics provide operations that can safely coordinate access to atomic objects between threads. `volatile` is not a substitute for atomic operations, and atomics do not make unrelated shared data safe automatically.
 
-| [Previous: Store Variable-Length Data in a Flexible Array Member](135-store-variable-length-data-in-a-flexible-array-member.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Store Variable-Length Data in a Flexible Array Member](135-store-variable-length-data-in-a-flexible-array-member.md) | [All chapters](../README.md) | [Next: Handle Signals and Non-local Jumps Carefully](137-handle-signals-and-non-local-jumps-carefully.md) |
 | --- | :---: | --- |
 
 ## Why ordinary shared writes are unsafe
