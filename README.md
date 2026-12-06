@@ -197,6 +197,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 101 - Solve Problems with a Clear Process](chapters/101-solve-problems-with-a-clear-process.md)
 - [Chapter 102 - Turn a Problem into a Logic Plan](chapters/102-turn-a-problem-into-a-logic-plan.md)
 - [Chapter 103 - Handle Errors and Edge Cases in a Solution](chapters/103-handle-errors-and-edge-cases-in-a-solution.md)
+- [Chapter 104 - Test a C Solution with Planned Cases](chapters/104-test-a-c-solution-with-planned-cases.md)
 
 ## License
 
