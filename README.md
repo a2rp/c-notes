@@ -125,6 +125,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 059 - Read and Validate User Input](chapters/059-read-and-validate-user-input.md)
 - [Chapter 060 - Inspect a Value's Memory Address](chapters/060-inspect-a-values-memory-address.md)
 - [Chapter 061 - Store and Use an Address with a Pointer](chapters/061-store-and-use-an-address-with-a-pointer.md)
+- [Chapter 062 - Connect Pointers to Array Elements](chapters/062-connect-pointers-to-array-elements.md)
 
 ## License
 
