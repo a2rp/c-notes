@@ -6,7 +6,7 @@
 
 **Core idea:** `const`, `volatile`, and `restrict` add specific rules to a type. They communicate how an object may be accessed, but they do not make unsafe operations safe by themselves.
 
-| [Previous: Share Interfaces with Headers and Linkage](128-share-interfaces-with-headers-and-linkage.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Share Interfaces with Headers and Linkage](128-share-interfaces-with-headers-and-linkage.md) | [All chapters](../README.md) | [Next: Understand Integer Promotions and Conversions](130-understand-integer-promotions-and-conversions.md) |
 | --- | :---: | --- |
 
 ## `const`: do not modify through this name
