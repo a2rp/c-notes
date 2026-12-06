@@ -214,6 +214,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 112 - Choose Fixed-Width Integer Types](chapters/112-choose-fixed-width-integer-types.md)
 - [Chapter 113 - Read Command-Line Arguments](chapters/113-read-command-line-arguments.md)
 
+### C data structures and algorithms
+
+- [Chapter 114 - Understand Data Structures and Algorithms](chapters/114-understand-data-structures-and-algorithms.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
