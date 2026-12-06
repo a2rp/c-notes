@@ -67,6 +67,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 018 - Store Decimal Measurements](chapters/018-store-decimal-measurements.md)
 - [Chapter 019 - Inspect Type Sizes](chapters/019-inspect-type-sizes.md)
 - [Chapter 020 - Match Types to Real Values](chapters/020-match-types-to-real-values.md)
+- [Chapter 021 - Explore Additional C Types](chapters/021-explore-additional-c-types.md)
 
 ## License
 
