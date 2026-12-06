@@ -62,6 +62,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C data types and constants
 
 - [Chapter 015 - Choose a C Data Type](chapters/015-choose-a-c-data-type.md)
+- [Chapter 016 - Store One Character at a Time](chapters/016-store-one-character-at-a-time.md)
 
 ## License
 
