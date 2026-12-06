@@ -182,6 +182,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 092 - Release Memory When Finished](chapters/092-release-memory-when-finished.md)
 - [Chapter 093 - Store Structures in Dynamic Memory](chapters/093-store-structures-in-dynamic-memory.md)
 - [Chapter 094 - Use Dynamic Memory in a Practical Example](chapters/094-use-dynamic-memory-in-a-practical-example.md)
+- [Chapter 095 - Avoid Common Memory Mistakes](chapters/095-avoid-common-memory-mistakes.md)
 
 ## License
 
