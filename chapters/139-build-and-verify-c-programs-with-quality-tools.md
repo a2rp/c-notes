@@ -70,4 +70,58 @@ When a test fails:
 
 ## Solved coding challenge: add a repeatable verification target
 
-Extend the Makefile with a `test` target that builds a test executable with warnings and debug symbols, then runs it. Keep `clean` responsible for removing both generated binaries. A solution can define `test: tests` followed by a tab-indented `./tests`, with a `tests:` rule that compiles the program and test source files. On Windows, use the executable suffix and run syntax appropriate to the selected shell. The key result is one documented command that rebuilds and runs the same tests consistently.
+Use a tiny calculator module to make the target concrete. `calculator.h` declares the function:
+
+```c
+#ifndef CALCULATOR_H
+#define CALCULATOR_H
+int add(int left, int right);
+#endif
+```
+
+`calculator.c` defines it:
+
+```c
+#include "calculator.h"
+
+int add(int left, int right)
+{
+    return left + right;
+}
+```
+
+`calculator_test.c` checks expected results:
+
+```c
+#include <assert.h>
+#include <stdio.h>
+#include "calculator.h"
+
+int main(void)
+{
+    assert(add(2, 3) == 5);
+    assert(add(-4, 1) == -3);
+    puts("All calculator tests passed");
+    return 0;
+}
+```
+
+The Makefile builds and runs the test program:
+
+```make
+CC = cc
+CFLAGS = -std=c17 -Wall -Wextra -Wpedantic -g
+
+calculator_test: calculator.c calculator_test.c calculator.h
+	$(CC) $(CFLAGS) calculator.c calculator_test.c -o calculator_test
+
+test: calculator_test
+	./calculator_test
+
+clean:
+	rm -f calculator_test
+
+.PHONY: test clean
+```
+
+Run `make test`; it prints `All calculator tests passed`. Run `make clean` to remove the generated executable. This recipe uses a Unix-like shell command for execution and cleanup. On Windows, adapt those two recipe lines for the shell being used, such as invoking `calculator_test.exe` and using the appropriate file removal command.
