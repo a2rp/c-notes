@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 127 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
+A beginner-friendly C study course with 128 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -47,7 +47,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
 | Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
 | Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
-| C standards and advanced language topics | 126-127 | Choose a language standard, compile, and link portable programs |
+| C standards and advanced language topics | 126-128 | Choose a language standard, compile, link, and organize program interfaces |
 
 ## Chapter index
 
@@ -234,6 +234,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 - [Chapter 126 - Choose a C Standard and Write Portable Code](chapters/126-choose-a-c-standard-and-write-portable-code.md)
 - [Chapter 127 - Understand Compilation and Linking](chapters/127-understand-compilation-and-linking.md)
+- [Chapter 128 - Share Interfaces with Headers and Linkage](chapters/128-share-interfaces-with-headers-and-linkage.md)
 
 ## License
 

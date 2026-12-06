@@ -6,7 +6,7 @@
 
 **Core idea:** A C program passes through preprocessing, compilation, assembly, and linking. Knowing these stages makes build errors easier to locate and helps you organize multi-file programs.
 
-| [Previous: Choose a C Standard and Write Portable Code](126-choose-a-c-standard-and-write-portable-code.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Choose a C Standard and Write Portable Code](126-choose-a-c-standard-and-write-portable-code.md) | [All chapters](../README.md) | [Next: Share Interfaces with Headers and Linkage](128-share-interfaces-with-headers-and-linkage.md) |
 | --- | :---: | --- |
 
 ## The build stages
