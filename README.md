@@ -222,6 +222,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 117 - Build a Last-In, First-Out Stack](chapters/117-build-a-last-in-first-out-stack.md)
 - [Chapter 118 - Process Items with a First-In, First-Out Queue](chapters/118-process-items-with-a-first-in-first-out-queue.md)
 - [Chapter 119 - Connect Data with a Linked List](chapters/119-connect-data-with-a-linked-list.md)
+- [Chapter 120 - Insert, Search, and Remove Linked List Nodes](chapters/120-insert-search-and-remove-linked-list-nodes.md)
 
 ## License
 
