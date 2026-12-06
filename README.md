@@ -74,6 +74,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C operators and Boolean logic
 
 - [Chapter 024 - Use Operators to Build Expressions](chapters/024-use-operators-to-build-expressions.md)
+- [Chapter 025 - Calculate with Arithmetic Operators](chapters/025-calculate-with-arithmetic-operators.md)
 
 ## License
 
