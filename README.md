@@ -53,6 +53,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 007 - Place Output on New Lines](chapters/007-place-output-on-new-lines.md)
 - [Chapter 008 - Write Helpful C Comments](chapters/008-write-helpful-c-comments.md)
 - [Chapter 009 - Store Data in C Variables](chapters/009-store-data-in-c-variables.md)
+- [Chapter 010 - Format Values for Output](chapters/010-format-values-for-output.md)
 
 ## License
 
