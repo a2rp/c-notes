@@ -101,6 +101,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 044 - Place Loops Inside Other Loops](chapters/044-place-loops-inside-other-loops.md)
 - [Chapter 045 - Apply Loops to Practical Counts](chapters/045-apply-loops-to-practical-counts.md)
 
+### C arrays
+
+- [Chapter 046 - Stop or Skip a Loop Iteration](chapters/046-stop-or-skip-a-loop-iteration.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
