@@ -6,7 +6,7 @@
 
 **Core idea:** Designated initializers name the fields or indexes being initialized. Compound literals create unnamed objects with a chosen type, which is useful when passing a short-lived structured value to a function.
 
-| [Previous: Accept a Variable Number of Arguments](133-accept-a-variable-number-of-arguments.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Accept a Variable Number of Arguments](133-accept-a-variable-number-of-arguments.md) | [All chapters](../README.md) | [Next: Store Variable-Length Data in a Flexible Array Member](135-store-variable-length-data-in-a-flexible-array-member.md) |
 | --- | :---: | --- |
 
 ## Designated structure initializers
