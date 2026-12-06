@@ -192,6 +192,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 099 - Report and Handle C Errors](chapters/099-report-and-handle-c-errors.md)
 - [Chapter 100 - Validate User Input Safely](chapters/100-validate-user-input-safely.md)
 
+### C problem solving
+
+- [Chapter 101 - Solve Problems with a Clear Process](chapters/101-solve-problems-with-a-clear-process.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
