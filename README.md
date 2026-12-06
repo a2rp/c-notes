@@ -113,6 +113,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 - [Chapter 051 - Arrange Data in a Two-Dimensional Array](chapters/051-arrange-data-in-a-two-dimensional-array.md)
 - [Chapter 052 - Store Text in a Character Array](chapters/052-store-text-in-a-character-array.md)
+- [Chapter 053 - End a C String with the Null Character](chapters/053-end-a-c-string-with-the-null-character.md)
 
 ## License
 
