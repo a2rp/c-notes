@@ -50,6 +50,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 004 - Read and Write Basic C Syntax](chapters/004-read-and-write-basic-c-syntax.md)
 - [Chapter 005 - Organize Instructions as C Statements](chapters/005-organize-instructions-as-c-statements.md)
 - [Chapter 006 - Print Program Output](chapters/006-print-program-output.md)
+- [Chapter 007 - Place Output on New Lines](chapters/007-place-output-on-new-lines.md)
 
 ## License
 
