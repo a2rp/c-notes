@@ -217,6 +217,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 ### C data structures and algorithms
 
 - [Chapter 114 - Understand Data Structures and Algorithms](chapters/114-understand-data-structures-and-algorithms.md)
+- [Chapter 115 - Search Data with Linear and Binary Search](chapters/115-search-data-with-linear-and-binary-search.md)
 
 ## License
 
