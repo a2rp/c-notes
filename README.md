@@ -157,6 +157,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 - [Chapter 079 - Model Related Data with a Structure](chapters/079-model-related-data-with-a-structure.md)
 - [Chapter 080 - Practice Modeling a Structure](chapters/080-practice-modeling-a-structure.md)
+- [Chapter 081 - Nest Structures to Describe Related Details](chapters/081-nest-structures-to-describe-related-details.md)
 
 ## License
 
