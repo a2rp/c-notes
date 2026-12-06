@@ -76,6 +76,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 024 - Use Operators to Build Expressions](chapters/024-use-operators-to-build-expressions.md)
 - [Chapter 025 - Calculate with Arithmetic Operators](chapters/025-calculate-with-arithmetic-operators.md)
 - [Chapter 026 - Update Values with Assignment Operators](chapters/026-update-values-with-assignment-operators.md)
+- [Chapter 027 - Compare Values](chapters/027-compare-values.md)
 
 ## License
 
