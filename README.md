@@ -78,6 +78,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 026 - Update Values with Assignment Operators](chapters/026-update-values-with-assignment-operators.md)
 - [Chapter 027 - Compare Values](chapters/027-compare-values.md)
 - [Chapter 028 - Combine Conditions with Logical Operators](chapters/028-combine-conditions-with-logical-operators.md)
+- [Chapter 029 - Read Operator Precedence Clearly](chapters/029-read-operator-precedence-clearly.md)
 
 ## License
 
