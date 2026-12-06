@@ -118,6 +118,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 055 - Write Special Characters in Strings](chapters/055-write-special-characters-in-strings.md)
 - [Chapter 056 - Use Standard String Functions](chapters/056-use-standard-string-functions.md)
 - [Chapter 057 - Classify and Convert Characters](chapters/057-classify-and-convert-characters.md)
+- [Chapter 058 - Store Several Strings in an Array](chapters/058-store-several-strings-in-an-array.md)
 
 ## License
 
