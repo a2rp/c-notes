@@ -59,6 +59,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 013 - Choose Clear C Variable Names](chapters/013-choose-clear-c-variable-names.md)
 - [Chapter 014 - Use Variables in Everyday Calculations](chapters/014-use-variables-in-everyday-calculations.md)
 
+### C data types and constants
+
+- [Chapter 015 - Choose a C Data Type](chapters/015-choose-a-c-data-type.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
