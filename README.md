@@ -150,6 +150,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 
 - [Chapter 076 - Open and Close Files Safely](chapters/076-open-and-close-files-safely.md)
 - [Chapter 077 - Write Text to a File](chapters/077-write-text-to-a-file.md)
+- [Chapter 078 - Read Text from a File](chapters/078-read-text-from-a-file.md)
 
 ## License
 
