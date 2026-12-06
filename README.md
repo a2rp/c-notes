@@ -138,6 +138,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 067 - Update Caller Data Through a Pointer](chapters/067-update-caller-data-through-a-pointer.md)
 - [Chapter 068 - Keep Data in the Right Scope](chapters/068-keep-data-in-the-right-scope.md)
 - [Chapter 069 - Declare a Function Before Calling It](chapters/069-declare-a-function-before-calling-it.md)
+- [Chapter 070 - Solve Function Design Challenges](chapters/070-solve-function-design-challenges.md)
 
 ## License
 
