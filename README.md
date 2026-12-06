@@ -184,6 +184,10 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 094 - Use Dynamic Memory in a Practical Example](chapters/094-use-dynamic-memory-in-a-practical-example.md)
 - [Chapter 095 - Avoid Common Memory Mistakes](chapters/095-avoid-common-memory-mistakes.md)
 
+### C errors and debugging
+
+- [Chapter 096 - Recognize Common C Program Errors](chapters/096-recognize-common-c-program-errors.md)
+
 ## License
 
 These notes are available under the [MIT License](LICENSE).
