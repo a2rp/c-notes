@@ -6,7 +6,7 @@
 
 **Core idea:** C converts integer operands before many operations. Promotions and signed/unsigned conversions can change a result, so make ranges and conversion points explicit.
 
-| [Previous: Use C Type Qualifiers Correctly](129-use-c-type-qualifiers-correctly.md) | [All chapters](../README.md) | [All chapters](../README.md) |
+| [Previous: Use C Type Qualifiers Correctly](129-use-c-type-qualifiers-correctly.md) | [All chapters](../README.md) | [Next: Avoid Undefined Behavior and Unsequenced Operations](131-avoid-undefined-behavior-and-unsequenced-operations.md) |
 | --- | :---: | --- |
 
 ## Integer promotions
@@ -63,6 +63,7 @@ Signed integer overflow is undefined behavior. For a positive addition, one safe
 
 ```c
 #include <limits.h>
+#include <stddef.h>
 
 int add_positive_ints(int left, int right, int *result)
 {
@@ -89,6 +90,7 @@ This particular helper accepts only nonnegative inputs. A general signed additio
 
 ```c
 #include <limits.h>
+#include <stddef.h>
 #include <stddef.h>
 
 int checked_add_nonnegative(int left, int right, int *sum)

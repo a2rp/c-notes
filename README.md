@@ -1,6 +1,6 @@
 # C Notes
 
-A beginner-friendly C study course with 130 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
+A beginner-friendly C study course with 131 numbered chapters. It starts with compiling a small program, then builds toward data types, decisions, loops, arrays, strings, user input, memory addresses, pointers, reusable functions, file handling, structured data, memory management, algorithms, and portable C practices.
 
 Each chapter uses original explanations and examples, followed by solved review questions, solved exercises, and a solved coding challenge. Follow the chapters in order so each idea builds on earlier ones.
 
@@ -47,7 +47,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 | Errors and problem solving | 096-104 | Diagnose faults, validate input, design logic, and test solutions |
 | Projects and C tools | 105-113 | Build complete programs with dates, randomness, macros, modules, and low-level types |
 | Data structures and algorithms | 114-125 | Search, sort, and organize data while reasoning about efficiency |
-| C standards and advanced language topics | 126-130 | Choose a standard, build programs, qualify types, and reason about integer conversions |
+| C standards and advanced language topics | 126-131 | Choose a standard, build programs, qualify types, and reason about conversions and expression behavior |
 
 ## Chapter index
 
@@ -237,6 +237,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 128 - Share Interfaces with Headers and Linkage](chapters/128-share-interfaces-with-headers-and-linkage.md)
 - [Chapter 129 - Use C Type Qualifiers Correctly](chapters/129-use-c-type-qualifiers-correctly.md)
 - [Chapter 130 - Understand Integer Promotions and Conversions](chapters/130-understand-integer-promotions-and-conversions.md)
+- [Chapter 131 - Avoid Undefined Behavior and Unsequenced Operations](chapters/131-avoid-undefined-behavior-and-unsequenced-operations.md)
 
 ## License
 
