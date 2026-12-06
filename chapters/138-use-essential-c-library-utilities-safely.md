@@ -89,4 +89,37 @@ assert(buffer != NULL); /* document an internal invariant */
 
 ## Solved coding challenge: parse and format a score
 
-Use `parse_int` to parse a score, reject values outside 0 through 100, then call `snprintf` to format `"Score: N"` into a fixed-size buffer. Check both the parse result and formatting result before using the buffer. For input `"84"`, the output is `Score: 84`; for `"101"`, report an invalid score; for `"8x"`, report invalid numeric text. The routines above supply the parsing and truncation checks.
+Use the `parse_int` helper from this chapter, then validate the score and check the bounded formatting result:
+
+```c
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+    if (argc != 2) {
+        fputs("Usage: score <number>\n", stderr);
+        return 1;
+    }
+
+    int score;
+    if (!parse_int(argv[1], &score)) {
+        fputs("Invalid numeric text\n", stderr);
+        return 1;
+    }
+    if (score < 0 || score > 100) {
+        fputs("Score must be from 0 through 100\n", stderr);
+        return 1;
+    }
+
+    char output[32];
+    int written = snprintf(output, sizeof output, "Score: %d", score);
+    if (written < 0 || (size_t)written >= sizeof output) {
+        fputs("Could not format score\n", stderr);
+        return 1;
+    }
+    puts(output);
+    return 0;
+}
+```
+
+Compile this `main` together with the `parse_int` definition and include `<stddef.h>` for `size_t`. Input `84` prints `Score: 84`; `101` reports an invalid score; `8x` reports invalid numeric text.
