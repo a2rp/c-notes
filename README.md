@@ -221,6 +221,7 @@ On Windows, the output executable is commonly run as `main.exe`. These are local
 - [Chapter 116 - Sort Values with Bubble Sort and `qsort`](chapters/116-sort-values-with-bubble-sort-and-qsort.md)
 - [Chapter 117 - Build a Last-In, First-Out Stack](chapters/117-build-a-last-in-first-out-stack.md)
 - [Chapter 118 - Process Items with a First-In, First-Out Queue](chapters/118-process-items-with-a-first-in-first-out-queue.md)
+- [Chapter 119 - Connect Data with a Linked List](chapters/119-connect-data-with-a-linked-list.md)
 
 ## License
 
