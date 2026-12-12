@@ -115,3 +115,7 @@ Include `<stddef.h>`. The count increases once for each reachable node. This ass
 
 | [Previous: Process Items with a First-In, First-Out Queue](118-process-items-with-a-first-in-first-out-queue.md) | [All chapters](../README.md) | [Next: Insert, Search, and Remove Linked List Nodes](120-insert-search-and-remove-linked-list-nodes.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

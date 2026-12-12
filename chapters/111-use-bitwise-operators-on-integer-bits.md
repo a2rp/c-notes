@@ -97,3 +97,7 @@ Include `<stddef.h>` for `NULL`. The bit index check prevents shifting by the ty
 
 | [Previous: Understand C Storage Classes](110-understand-c-storage-classes.md) | [All chapters](../README.md) | [Next: Choose Fixed-Width Integer Types](112-choose-fixed-width-integer-types.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Bitwise operators](https://en.cppreference.com/w/c/language/operator_arithmetic)

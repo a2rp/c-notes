@@ -92,3 +92,7 @@ The caller guarantees ascending order and a valid array when count is nonzero. T
 
 | [Previous: Understand Data Structures and Algorithms](114-understand-data-structures-and-algorithms.md) | [All chapters](../README.md) | [Next: Sort Values with Bubble Sort and `qsort`](116-sort-values-with-bubble-sort-and-qsort.md) |
 | --- | :---: | --- |
+
+## References
+
+- [bsearch](https://en.cppreference.com/w/c/algorithm/bsearch)

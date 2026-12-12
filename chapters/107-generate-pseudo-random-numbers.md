@@ -101,3 +101,7 @@ Include `<stdio.h>`, `<stdlib.h>`, and `<time.h>`. If the program already seeded
 
 | [Previous: Work with Calendar Date and Time](106-work-with-calendar-date-and-time.md) | [All chapters](../README.md) | [Next: Use Macros for Compile-Time Substitution](108-use-macros-for-compile-time-substitution.md) |
 | --- | :---: | --- |
+
+## References
+
+- [rand and srand](https://en.cppreference.com/w/c/numeric/random)

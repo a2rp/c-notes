@@ -105,3 +105,7 @@ Include `<stddef.h>`. The constant macro is a simple token replacement. The func
 
 | [Previous: Generate Pseudo-Random Numbers](107-generate-pseudo-random-numbers.md) | [All chapters](../README.md) | [Next: Organize a C Program into Source Files](109-organize-a-c-program-into-source-files.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C preprocessor](https://en.cppreference.com/w/c/preprocessor)

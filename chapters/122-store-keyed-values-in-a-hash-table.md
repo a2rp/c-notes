@@ -119,3 +119,7 @@ The function converts the count to `double` so division is not integer division.
 
 | [Previous: Organize Values in a Binary Search Tree](121-organize-values-in-a-binary-search-tree.md) | [All chapters](../README.md) | [Next: Compare Algorithm Costs with Big O](123-compare-algorithm-costs-with-big-o.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

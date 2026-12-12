@@ -99,3 +99,7 @@ Include `<stddef.h>`. Test the empty queue, one item, wraparound after several r
 
 | [Previous: Build a Last-In, First-Out Stack](117-build-a-last-in-first-out-stack.md) | [All chapters](../README.md) | [Next: Connect Data with a Linked List](119-connect-data-with-a-linked-list.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

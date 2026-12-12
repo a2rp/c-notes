@@ -106,3 +106,7 @@ Include `<stddef.h>` and `<time.h>`. The caller supplies a writable buffer and c
 
 | [Previous: Build a Small C Console Project](105-build-a-small-c-console-project.md) | [All chapters](../README.md) | [Next: Generate Pseudo-Random Numbers](107-generate-pseudo-random-numbers.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Date and time library](https://en.cppreference.com/w/c/chrono)

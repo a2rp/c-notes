@@ -100,3 +100,7 @@ Test 2000 and 2400 as leap years, 1900 and 2100 as common years, and 2024 as a l
 
 | [Previous: Solve Problems with a Clear Process](101-solve-problems-with-a-clear-process.md) | [All chapters](../README.md) | [Next: Handle Errors and Edge Cases in a Solution](103-handle-errors-and-edge-cases-in-a-solution.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

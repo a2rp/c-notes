@@ -132,3 +132,7 @@ Include `<stddef.h>`. It returns zero for an empty tree and counts the root plus
 
 | [Previous: Insert, Search, and Remove Linked List Nodes](120-insert-search-and-remove-linked-list-nodes.md) | [All chapters](../README.md) | [Next: Store Keyed Values in a Hash Table](122-store-keyed-values-in-a-hash-table.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

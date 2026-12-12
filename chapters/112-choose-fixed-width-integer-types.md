@@ -102,3 +102,7 @@ This program requires an implementation that provides `int32_t`. If the type is 
 
 | [Previous: Use Bitwise Operators on Integer Bits](111-use-bitwise-operators-on-integer-bits.md) | [All chapters](../README.md) | [Next: Read Command-Line Arguments](113-read-command-line-arguments.md) |
 | --- | :---: | --- |
+
+## References
+
+- [<stdint.h> fixed-width types](https://en.cppreference.com/w/c/types/integer)

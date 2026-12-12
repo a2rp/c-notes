@@ -98,3 +98,7 @@ The caller provides a valid array whenever `count` is nonzero. The loop visits e
 
 | [Previous: Validate User Input Safely](100-validate-user-input-safely.md) | [All chapters](../README.md) | [Next: Turn a Problem into a Logic Plan](102-turn-a-problem-into-a-logic-plan.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

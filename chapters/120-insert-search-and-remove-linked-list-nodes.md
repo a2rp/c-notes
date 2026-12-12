@@ -133,3 +133,7 @@ The caller owns the list and frees the inserted node later as part of list destr
 
 | [Previous: Connect Data with a Linked List](119-connect-data-with-a-linked-list.md) | [All chapters](../README.md) | [Next: Organize Values in a Binary Search Tree](121-organize-values-in-a-binary-search-tree.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Dynamic memory management](https://en.cppreference.com/w/c/memory)

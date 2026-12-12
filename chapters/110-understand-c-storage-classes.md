@@ -100,3 +100,7 @@ Successive calls return 1, then 2, then 3. For a long-running application, defin
 
 | [Previous: Organize a C Program into Source Files](109-organize-a-c-program-into-source-files.md) | [All chapters](../README.md) | [Next: Use Bitwise Operators on Integer Bits](111-use-bitwise-operators-on-integer-bits.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Storage-class specifiers](https://en.cppreference.com/w/c/language/storage_duration)

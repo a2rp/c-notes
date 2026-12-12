@@ -131,3 +131,7 @@ Build with `cc -std=c17 -Wall -Wextra -Wpedantic main.c max_value.c -o app`. The
 
 | [Previous: Use Macros for Compile-Time Substitution](108-use-macros-for-compile-time-substitution.md) | [All chapters](../README.md) | [Next: Understand C Storage Classes](110-understand-c-storage-classes.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C translation units](https://en.cppreference.com/w/c/language/translation_phases)

@@ -103,3 +103,7 @@ The cases cover either argument being larger, equal values, and negative values.
 
 | [Previous: Handle Errors and Edge Cases in a Solution](103-handle-errors-and-edge-cases-in-a-solution.md) | [All chapters](../README.md) | [Next: Build a Small C Console Project](105-build-a-small-c-console-project.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

@@ -130,3 +130,7 @@ For this fixed list, the caller ensures `count <= MAX_BOOKS` and every entry is 
 
 | [Previous: Test a C Solution with Planned Cases](104-test-a-c-solution-with-planned-cases.md) | [All chapters](../README.md) | [Next: Work with Calendar Date and Time](106-work-with-calendar-date-and-time.md) |
 | --- | :---: | --- |
+
+## References
+
+- [GCC documentation](https://gcc.gnu.org/onlinedocs/)

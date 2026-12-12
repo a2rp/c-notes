@@ -101,3 +101,7 @@ Include `<stddef.h>`. The function checks the boundary before access and leaves 
 
 | [Previous: Turn a Problem into a Logic Plan](102-turn-a-problem-into-a-logic-plan.md) | [All chapters](../README.md) | [Next: Test a C Solution with Planned Cases](104-test-a-c-solution-with-planned-cases.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C error handling](https://en.cppreference.com/w/c/error)

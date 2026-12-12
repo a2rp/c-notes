@@ -93,3 +93,7 @@ The pointer to the stack is `const` because peeking does not change it. Test an 
 
 | [Previous: Sort Values with Bubble Sort and `qsort`](116-sort-values-with-bubble-sort-and-qsort.md) | [All chapters](../README.md) | [Next: Process Items with a First-In, First-Out Queue](118-process-items-with-a-first-in-first-out-queue.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

@@ -75,3 +75,7 @@ The function uses a linear scan and returns zero when there are no matches. The 
 
 | [Previous: Read Command-Line Arguments](113-read-command-line-arguments.md) | [All chapters](../README.md) | [Next: Search Data with Linear and Binary Search](115-search-data-with-linear-and-binary-search.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

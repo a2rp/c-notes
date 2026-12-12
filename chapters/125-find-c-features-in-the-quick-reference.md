@@ -157,3 +157,7 @@ The caller checks the returned pointer, initializes elements before reading, and
 
 | [Previous: Practice with Original C Examples](124-practice-with-original-c-examples.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language and library reference](https://en.cppreference.com/w/c)

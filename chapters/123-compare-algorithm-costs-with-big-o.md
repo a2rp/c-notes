@@ -99,3 +99,7 @@ It takes `O(n)` time because it may inspect every element, and `O(1)` additional
 
 | [Previous: Store Keyed Values in a Hash Table](122-store-keyed-values-in-a-hash-table.md) | [All chapters](../README.md) | [Next: Practice with Original C Examples](124-practice-with-original-c-examples.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

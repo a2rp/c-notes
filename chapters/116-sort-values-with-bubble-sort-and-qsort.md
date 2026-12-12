@@ -103,3 +103,7 @@ Call `qsort(values, count, sizeof values[0], compare_ints_descending)`. The comp
 
 | [Previous: Search Data with Linear and Binary Search](115-search-data-with-linear-and-binary-search.md) | [All chapters](../README.md) | [Next: Build a Last-In, First-Out Stack](117-build-a-last-in-first-out-stack.md) |
 | --- | :---: | --- |
+
+## References
+
+- [qsort](https://en.cppreference.com/w/c/algorithm/qsort)

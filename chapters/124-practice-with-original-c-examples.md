@@ -142,3 +142,7 @@ The function checks each record once and uses constant extra space. The caller p
 
 | [Previous: Compare Algorithm Costs with Big O](123-compare-algorithm-costs-with-big-o.md) | [All chapters](../README.md) | [Next: Find C Features in the Quick Reference](125-find-c-features-in-the-quick-reference.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

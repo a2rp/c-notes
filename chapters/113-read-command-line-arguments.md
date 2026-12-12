@@ -118,3 +118,7 @@ The range check ensures the doubled result fits in `int` range, while the parsed
 
 | [Previous: Choose Fixed-Width Integer Types](112-choose-fixed-width-integer-types.md) | [All chapters](../README.md) | [Next: Understand Data Structures and Algorithms](114-understand-data-structures-and-algorithms.md) |
 | --- | :---: | --- |
+
+## References
+
+- [main function parameters](https://en.cppreference.com/w/c/language/main_function)
