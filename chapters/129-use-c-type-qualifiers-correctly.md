@@ -89,3 +89,7 @@ int find_maximum(const int values[], size_t count, int *maximum)
 ```
 
 The input array is read-only through `values`; the result is written through `maximum`. For `{4, 9, 2}`, the function returns 1 and stores 9. Add `<stddef.h>` as shown for `size_t` and `NULL`.
+
+## References
+
+- [Type qualifiers](https://en.cppreference.com/w/c/language/qualifiers)

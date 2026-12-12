@@ -79,3 +79,7 @@ int set_priority(struct TaskFlags *task, unsigned int priority)
 ```
 
 Include `<stddef.h>` for `NULL`. A 2-bit unsigned field can represent 0 through 3. The function validates the input before assigning it; it does not promise a specific memory layout for `TaskFlags`.
+
+## References
+
+- [Bit-field declarations](https://en.cppreference.com/w/c/language/bit_field)

@@ -108,3 +108,7 @@ int main(void)
 ```
 
 Build with `cc -std=c17 -Wall -Wextra -Wpedantic main.c counter.c -o counter`. The output is `3`; the mutable storage stays private, while callers use the declared interface.
+
+## References
+
+- [External and internal linkage](https://en.cppreference.com/w/c/language/storage_duration)

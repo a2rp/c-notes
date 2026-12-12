@@ -103,3 +103,7 @@ int checked_add_nonnegative(int left, int right, int *sum)
 ```
 
 For `17` and `25`, it returns 1 and stores 42. For `INT_MAX` and 1, it returns 0 without evaluating an overflowing addition. A production API can use an enum result to distinguish invalid input from overflow.
+
+## References
+
+- [Implicit conversions](https://en.cppreference.com/w/c/language/conversion)

@@ -74,3 +74,7 @@ unsigned int request_total(void)
 ```
 
 Each call increments the counter atomically. If only the total is shared, relaxed order is sufficient. This code demonstrates atomic operations; it does not itself create threads. Compile in C11 or later mode, and verify that the chosen compiler supports `<stdatomic.h>`.
+
+## References
+
+- [C atomic operations](https://en.cppreference.com/w/c/atomic)

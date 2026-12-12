@@ -78,3 +78,7 @@ int average_values(const int values[], size_t count, double *average)
 ```
 
 For `{2, 4, 7}`, it returns 1 and stores about `4.333333`. Converting each item before summing avoids signed integer sum overflow for values representable as `double`. The caller still needs to provide a valid array for the stated count.
+
+## References
+
+- [Undefined behavior](https://en.cppreference.com/w/c/language/behavior)

@@ -125,3 +125,7 @@ clean:
 ```
 
 Run `make test`; it prints `All calculator tests passed`. Run `make clean` to remove the generated executable. This recipe uses a Unix-like shell command for execution and cleanup. On Windows, adapt those two recipe lines for the shell being used, such as invoking `calculator_test.exe` and using the appropriate file removal command.
+
+## References
+
+- [GCC warning options](https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html)

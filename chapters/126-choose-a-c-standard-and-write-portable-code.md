@@ -157,3 +157,7 @@ bool allocation_size_is_valid(size_t count, size_t element_size)
 
 `SIZE_MAX` comes from `<stdint.h>` when the implementation provides the corresponding `size_t` limit macro. The division check happens before multiplication. For example, if `element_size` is 4, a count larger than `SIZE_MAX / 4` is rejected.
 
+
+## References
+
+- [C standards and versions](https://en.cppreference.com/w/c/23)

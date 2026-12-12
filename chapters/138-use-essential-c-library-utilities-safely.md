@@ -123,3 +123,7 @@ int main(int argc, char *argv[])
 ```
 
 Compile this `main` together with the `parse_int` definition and include `<stddef.h>` for `size_t`. Input `84` prints `Score: 84`; `101` reports an invalid score; `8x` reports invalid numeric text.
+
+## References
+
+- [C standard library reference](https://en.cppreference.com/w/c)

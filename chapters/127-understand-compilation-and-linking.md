@@ -83,3 +83,7 @@ Compile both `.c` files together: `cc -std=c17 main.c price.c -o price_demo`. Th
 ## Solved coding challenge: separate a greeting function
 
 Create `greeting.h` declaring `void print_greeting(void);`, `greeting.c` defining it with `puts("Hello from a module");`, and `main.c` including the header and calling it. Build with `cc -std=c17 -Wall -Wextra -Wpedantic main.c greeting.c -o greeting`. The program prints one greeting line. The declaration is visible while compiling `main.c`, and the definition is supplied to the linker.
+
+## References
+
+- [GCC compilation options](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)

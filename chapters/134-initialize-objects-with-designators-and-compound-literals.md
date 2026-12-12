@@ -104,3 +104,7 @@ int configure_demo(void)
 ```
 
 `configure_demo` returns 1. The compound literal remains alive for the full function call, and named fields make each setting clear. Compile in C99 or later mode.
+
+## References
+
+- [Designated initializers](https://en.cppreference.com/w/c/language/aggregate_initialization)

@@ -96,3 +96,7 @@ void print_numbers(const char *label, size_t count, ...)
 ```
 
 `print_numbers("scores:", 3, 7, 8, 10)` prints `scores: 7 8 10`. The caller must supply exactly three arguments of type `int` after the count. For public APIs, validate the label and prefer a checked array interface if the variable argument form is not essential.
+
+## References
+
+- [Variadic functions](https://en.cppreference.com/w/c/variadic)

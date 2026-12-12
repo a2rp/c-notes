@@ -130,3 +130,7 @@ int main(void)
 ```
 
 The handler only sets the flag. Once the loop ends, normal program flow writes the final log entry, releases the allocation, and closes the file. If a work loop can block for a long time, use an appropriate platform or I/O design so it can observe the shutdown request.
+
+## References
+
+- [Signal handling](https://en.cppreference.com/w/c/program/signal)

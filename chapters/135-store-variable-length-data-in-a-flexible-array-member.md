@@ -100,3 +100,7 @@ struct Packet *packet_from(const unsigned char source[], size_t count)
 ```
 
 For a three-byte source `{ 2, 4, 8 }`, the returned packet stores count 3 and copies all values. The caller owns the allocation and must call `free(packet)`. Include `<stddef.h>` for `NULL`; `SIZE_MAX` is supplied by `<stdint.h>` where available.
+
+## References
+
+- [Flexible array members](https://en.cppreference.com/w/c/language/struct)
