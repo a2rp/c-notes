@@ -140,3 +140,7 @@ The total is 1,600 cents. The parentheses show that the item subtotal is calcula
 
 | [Previous: Keep Program Values Constant](023-keep-program-values-constant.md) | [All chapters](../README.md) | [Next: Calculate with Arithmetic Operators](025-calculate-with-arithmetic-operators.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Expressions](https://en.cppreference.com/w/c/language/expressions)

@@ -142,3 +142,7 @@ The output is `Route: 3.4 km` and `Route: 3400 m`. The conversion factor has a c
 
 | [Previous: Convert Between C Types](022-convert-between-c-types.md) | [All chapters](../README.md) | [Next: Use Operators to Build Expressions](024-use-operators-to-build-expressions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [const type qualifier](https://en.cppreference.com/w/c/language/const)

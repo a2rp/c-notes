@@ -113,3 +113,7 @@ The names make the calculation understandable without comments. The result repor
 
 | [Previous: Declare Several Related Variables](012-declare-several-related-variables.md) | [All chapters](../README.md) | [Next: Use Variables in Everyday Calculations](014-use-variables-in-everyday-calculations.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Identifiers](https://en.cppreference.com/w/c/language/identifier)

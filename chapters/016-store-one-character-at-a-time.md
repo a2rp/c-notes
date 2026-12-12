@@ -193,3 +193,7 @@ Typing `s` and pressing Enter prints `Starting.`. The check handles end-of-file 
 
 | [Previous: Choose a C Data Type](015-choose-a-c-data-type.md) | [All chapters](../README.md) | [Next: Work with Whole Numbers](017-work-with-whole-numbers.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Character types](https://en.cppreference.com/w/c/language/arithmetic_types#Character_types)

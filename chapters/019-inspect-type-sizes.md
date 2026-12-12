@@ -156,3 +156,7 @@ The first output is `Readings: 5`. The second output is the implementation's sto
 
 | [Previous: Store Decimal Measurements](018-store-decimal-measurements.md) | [All chapters](../README.md) | [Next: Match Types to Real Values](020-match-types-to-real-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [sizeof operator](https://en.cppreference.com/w/c/language/sizeof)

@@ -115,3 +115,7 @@ The comment explains the relationship behind the multiplier rather than narratin
 
 | [Previous: Place Output on New Lines](007-place-output-on-new-lines.md) | [All chapters](../README.md) | [Next: Store Data in C Variables](009-store-data-in-c-variables.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Comments](https://en.cppreference.com/w/c/comment)

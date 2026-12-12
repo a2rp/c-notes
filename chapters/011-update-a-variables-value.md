@@ -103,3 +103,7 @@ The balance becomes 2,945 cents: 2,500 + 875 - 430. Integer cents avoid storing 
 
 | [Previous: Format Values for Output](010-format-values-for-output.md) | [All chapters](../README.md) | [Next: Declare Several Related Variables](012-declare-several-related-variables.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Assignment operators](https://en.cppreference.com/w/c/language/operator_assignment)

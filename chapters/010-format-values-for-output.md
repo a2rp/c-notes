@@ -123,3 +123,7 @@ The `%.1f` rounds the displayed value to one decimal digit, and `%%` writes the 
 
 | [Previous: Store Data in C Variables](009-store-data-in-c-variables.md) | [All chapters](../README.md) | [Next: Update a Variable's Value](011-update-a-variables-value.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [printf format specification](https://en.cppreference.com/w/c/io/fprintf)

@@ -177,3 +177,7 @@ The program prints job 42, state value 2, and `complete yes`. A later formatting
 
 | [Previous: Match Types to Real Values](020-match-types-to-real-values.md) | [All chapters](../README.md) | [Next: Convert Between C Types](022-convert-between-c-types.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [C type system](https://en.cppreference.com/w/c/language/types)

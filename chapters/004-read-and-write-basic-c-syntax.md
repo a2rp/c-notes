@@ -121,3 +121,7 @@ The variables are declared before they are read. Each declaration and call is a 
 
 | [Previous: Set Up a C Compiler](003-set-up-a-c-compiler.md) | [All chapters](../README.md) | [Next: Organize Instructions as C Statements](005-organize-instructions-as-c-statements.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c/language)

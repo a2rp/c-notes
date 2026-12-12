@@ -145,3 +145,7 @@ The output is 1,100 cents and 2.60 kg. The variable names show the unit for each
 
 | [Previous: Inspect Type Sizes](019-inspect-type-sizes.md) | [All chapters](../README.md) | [Next: Explore Additional C Types](021-explore-additional-c-types.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types)

@@ -142,3 +142,7 @@ In a `printf` format string, `%%` prints a literal percent sign. The other speci
 
 | [Previous: Organize Instructions as C Statements](005-organize-instructions-as-c-statements.md) | [All chapters](../README.md) | [Next: Place Output on New Lines](007-place-output-on-new-lines.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [printf](https://en.cppreference.com/w/c/io/fprintf)

@@ -146,3 +146,7 @@ The output is `Completion: 58.3%`. Casting before the division preserves the fra
 
 | [Previous: Explore Additional C Types](021-explore-additional-c-types.md) | [All chapters](../README.md) | [Next: Keep Program Values Constant](023-keep-program-values-constant.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Explicit type conversion](https://en.cppreference.com/w/c/language/cast)

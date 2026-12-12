@@ -231,3 +231,7 @@ The solution uses a type that fits each value and matching output conversions. T
 
 | [Previous: Use Variables in Everyday Calculations](014-use-variables-in-everyday-calculations.md) | [All chapters](../README.md) | [Next: Store One Character at a Time](016-store-one-character-at-a-time.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arithmetic types](https://en.cppreference.com/w/c/language/arithmetic_types)

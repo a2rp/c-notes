@@ -137,3 +137,7 @@ The result is 6 full boxes with 5 items left. Input checks protect the division 
 
 | [Previous: Use Operators to Build Expressions](024-use-operators-to-build-expressions.md) | [All chapters](../README.md) | [Next: Update Values with Assignment Operators](026-update-values-with-assignment-operators.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arithmetic operators](https://en.cppreference.com/w/c/language/operator_arithmetic)

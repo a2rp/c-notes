@@ -150,3 +150,7 @@ The program uses `puts`, so every string is followed by a newline. Replace one m
 
 | [Previous: Understand What C Is](002-understand-what-c-is.md) | [All chapters](../README.md) | [Next: Read and Write Basic C Syntax](004-read-and-write-basic-c-syntax.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [GCC installation and configuration](https://gcc.gnu.org/install/)

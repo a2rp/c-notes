@@ -116,3 +116,7 @@ The program uses `puts`, so each message appears on its own line. Compile it wit
 
 | [All chapters](../README.md) | [Next: Understand What C Is](002-understand-what-c-is.md) |
 | :---: | ---: |
+
+## References
+
+- [The C programming language](https://en.cppreference.com/w/c)

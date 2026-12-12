@@ -162,3 +162,7 @@ For the supplied values, the program prints `Total items: 205`. The range check 
 
 | [Previous: Store One Character at a Time](016-store-one-character-at-a-time.md) | [All chapters](../README.md) | [Next: Store Decimal Measurements](018-store-decimal-measurements.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Integer types](https://en.cppreference.com/w/c/language/arithmetic_types#Integer_types)

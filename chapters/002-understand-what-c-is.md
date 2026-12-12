@@ -105,3 +105,7 @@ Practice: 30 minutes
 
 | [Previous: Follow a Practical Path into C](001-follow-a-practical-path-into-c.md) | [All chapters](../README.md) | [Next: Set Up a C Compiler](003-set-up-a-c-compiler.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

@@ -102,3 +102,7 @@ The program uses separate declarations because the values represent different it
 
 | [Previous: Update a Variable's Value](011-update-a-variables-value.md) | [All chapters](../README.md) | [Next: Choose Clear C Variable Names](013-choose-clear-c-variable-names.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Declarations](https://en.cppreference.com/w/c/language/declarations)

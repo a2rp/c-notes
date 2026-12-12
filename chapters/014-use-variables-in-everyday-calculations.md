@@ -110,3 +110,7 @@ The total is 100 minutes, and the average is about 33.3 minutes per session. Div
 
 | [Previous: Choose Clear C Variable Names](013-choose-clear-c-variable-names.md) | [All chapters](../README.md) | [Next: Choose a C Data Type](015-choose-a-c-data-type.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arithmetic operators](https://en.cppreference.com/w/c/language/operator_arithmetic)

@@ -113,3 +113,7 @@ The first two block items are declarations. The `printf` calls and `return` are 
 
 | [Previous: Read and Write Basic C Syntax](004-read-and-write-basic-c-syntax.md) | [All chapters](../README.md) | [Next: Print Program Output](006-print-program-output.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Statements](https://en.cppreference.com/w/c/language/statements)

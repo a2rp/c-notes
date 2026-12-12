@@ -119,3 +119,7 @@ The result is 17 pages because the starting page is not counted as a page comple
 
 | [Previous: Write Helpful C Comments](008-write-helpful-c-comments.md) | [All chapters](../README.md) | [Next: Format Values for Output](010-format-values-for-output.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Objects and variables](https://en.cppreference.com/w/c/language/object)

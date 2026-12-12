@@ -116,3 +116,7 @@ Each `printf` call explicitly ends its output line with `\n`.
 
 | [Previous: Print Program Output](006-print-program-output.md) | [All chapters](../README.md) | [Next: Write Helpful C Comments](008-write-helpful-c-comments.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Escape sequences](https://en.cppreference.com/w/c/language/escape)

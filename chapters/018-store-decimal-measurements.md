@@ -148,3 +148,7 @@ The distance is 23.00 km and the pace is about 3.26 minutes per kilometer. A pro
 
 | [Previous: Work with Whole Numbers](017-work-with-whole-numbers.md) | [All chapters](../README.md) | [Next: Inspect Type Sizes](019-inspect-type-sizes.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Floating-point types](https://en.cppreference.com/w/c/language/arithmetic_types#Floating-point_types)
