@@ -118,3 +118,7 @@ The score becomes 98. Each operation clearly updates the existing value. A real 
 
 | [Previous: Calculate with Arithmetic Operators](025-calculate-with-arithmetic-operators.md) | [All chapters](../README.md) | [Next: Compare Values](027-compare-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Assignment operators](https://en.cppreference.com/w/c/language/operator_assignment)

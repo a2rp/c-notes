@@ -133,3 +133,7 @@ The reservation is approved. Parentheses make the alternative access rule clear,
 
 | [Previous: Compare Values](027-compare-values.md) | [All chapters](../README.md) | [Next: Read Operator Precedence Clearly](029-read-operator-precedence-clearly.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Logical operators](https://en.cppreference.com/w/c/language/operator_logical)

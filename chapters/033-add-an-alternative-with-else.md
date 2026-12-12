@@ -117,3 +117,7 @@ The request is approved because it is positive and no greater than the available
 
 | [Previous: Make a Decision with `if`](032-make-a-decision-with-if.md) | [All chapters](../README.md) | [Next: Choose Among Ranges with `else if`](034-choose-among-ranges-with-else-if.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [if statement](https://en.cppreference.com/w/c/language/if)

@@ -134,3 +134,7 @@ The program prints that management access is missing. The second permission deci
 
 | [Previous: Shorten a Simple Choice](035-shorten-a-simple-choice.md) | [All chapters](../README.md) | [Next: Combine Decision Rules with Logic](037-combine-decision-rules-with-logic.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [if statement](https://en.cppreference.com/w/c/language/if)

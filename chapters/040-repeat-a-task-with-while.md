@@ -136,3 +136,7 @@ The target is reached after 4 deposits, with a balance of 4,400 cents. A product
 
 | [Previous: Select a Named Option with `switch`](039-select-a-named-option-with-switch.md) | [All chapters](../README.md) | [Next: Run a Loop Body Before Checking](041-run-a-loop-body-before-checking.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [while loop](https://en.cppreference.com/w/c/language/while)

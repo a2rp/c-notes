@@ -129,3 +129,7 @@ The total is 6,990 cents, the average is about 998.6 cents, and two days exceed 
 
 | [Previous: Visit Array Elements with a Loop](049-visit-array-elements-with-a-loop.md) | [All chapters](../README.md) | [Next: Arrange Data in a Two-Dimensional Array](051-arrange-data-in-a-two-dimensional-array.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arrays](https://en.cppreference.com/w/c/language/array)

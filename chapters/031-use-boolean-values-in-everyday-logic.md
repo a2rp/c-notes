@@ -128,3 +128,7 @@ The learner can submit because the active extension allows the late submission, 
 
 | [Previous: Represent True and False](030-represent-true-and-false.md) | [All chapters](../README.md) | [Next: Make a Decision with `if`](032-make-a-decision-with-if.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Boolean type](https://en.cppreference.com/w/c/language/arithmetic_types#Boolean_type)

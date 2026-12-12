@@ -105,3 +105,7 @@ The first row is `[1,1] [1,2] [1,3]`, followed by the rows for 2 and 3. The oute
 
 | [Previous: Repeat a Counted Task with `for`](043-repeat-a-counted-task-with-for.md) | [All chapters](../README.md) | [Next: Apply Loops to Practical Counts](045-apply-loops-to-practical-counts.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [for loop](https://en.cppreference.com/w/c/language/for)

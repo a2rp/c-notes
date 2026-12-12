@@ -152,3 +152,7 @@ The output is `Convert hours to minutes`. Each valid choice is separate, and the
 
 | [Previous: Apply Decisions to Everyday Rules](038-apply-decisions-to-everyday-rules.md) | [All chapters](../README.md) | [Next: Repeat a Task with `while`](040-repeat-a-task-with-while.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [switch statement](https://en.cppreference.com/w/c/language/switch)

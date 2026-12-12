@@ -122,3 +122,7 @@ The loop prints seven readings. Each array access uses an index from 0 through 6
 
 | [Previous: Stop or Skip a Loop Iteration](046-stop-or-skip-a-loop-iteration.md) | [All chapters](../README.md) | [Next: Find an Array's Element Count](048-find-an-arrays-element-count.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arrays](https://en.cppreference.com/w/c/language/array)

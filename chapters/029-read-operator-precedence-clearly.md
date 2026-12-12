@@ -134,3 +134,7 @@ The applicant is eligible because the mentor approved the exception. Named inter
 
 | [Previous: Combine Conditions with Logical Operators](028-combine-conditions-with-logical-operators.md) | [All chapters](../README.md) | [Next: Represent True and False](030-represent-true-and-false.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Operator precedence](https://en.cppreference.com/w/c/language/operator_precedence)

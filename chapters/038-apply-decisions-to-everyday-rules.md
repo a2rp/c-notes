@@ -138,3 +138,7 @@ The example prints `Priority`. Try 0, 2, 2.01, 10, and 10.01 to verify the bound
 
 | [Previous: Combine Decision Rules with Logic](037-combine-decision-rules-with-logic.md) | [All chapters](../README.md) | [Next: Select a Named Option with `switch`](039-select-a-named-option-with-switch.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Selection statements](https://en.cppreference.com/w/c/language/selection)

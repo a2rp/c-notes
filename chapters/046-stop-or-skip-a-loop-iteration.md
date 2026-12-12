@@ -126,3 +126,7 @@ The output is 7. Even numbers are skipped, and the loop stops immediately when i
 
 | [Previous: Apply Loops to Practical Counts](045-apply-loops-to-practical-counts.md) | [All chapters](../README.md) | [Next: Store Several Values in an Array](047-store-several-values-in-an-array.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [break and continue statements](https://en.cppreference.com/w/c/language/break)

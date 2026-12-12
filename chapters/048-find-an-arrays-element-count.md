@@ -132,3 +132,7 @@ The output is `71 84 93 88`. The caller calculates the count before passing the 
 
 | [Previous: Store Several Values in an Array](047-store-several-values-in-an-array.md) | [All chapters](../README.md) | [Next: Visit Array Elements with a Loop](049-visit-array-elements-with-a-loop.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [sizeof operator](https://en.cppreference.com/w/c/language/sizeof)

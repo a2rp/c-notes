@@ -124,3 +124,7 @@ The output is `Task can start: yes`. Each state has a descriptive name, and `!ma
 
 | [Previous: Read Operator Precedence Clearly](029-read-operator-precedence-clearly.md) | [All chapters](../README.md) | [Next: Use Boolean Values in Everyday Logic](031-use-boolean-values-in-everyday-logic.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Boolean type](https://en.cppreference.com/w/c/language/arithmetic_types#Boolean_type)

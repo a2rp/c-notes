@@ -113,3 +113,7 @@ The output is `Member fee: 300 cents`. Each conditional expression chooses one v
 
 | [Previous: Choose Among Ranges with `else if`](034-choose-among-ranges-with-else-if.md) | [All chapters](../README.md) | [Next: Check a Decision Inside Another Decision](036-check-a-decision-inside-another-decision.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Conditional operator](https://en.cppreference.com/w/c/language/operator_other)

@@ -109,3 +109,7 @@ The total is 160 minutes, and three sessions last at least 30 minutes. The loop 
 
 | [Previous: Place Loops Inside Other Loops](044-place-loops-inside-other-loops.md) | [All chapters](../README.md) | [Next: Stop or Skip a Loop Iteration](046-stop-or-skip-a-loop-iteration.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Iteration statements](https://en.cppreference.com/w/c/language/iteration)

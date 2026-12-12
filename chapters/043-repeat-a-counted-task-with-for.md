@@ -111,3 +111,7 @@ The first line is `7 x 1 = 7` and the last line is `7 x 10 = 70`. Change `base` 
 
 | [Previous: Use a Loop for a Practical Process](042-use-a-loop-for-a-practical-process.md) | [All chapters](../README.md) | [Next: Place Loops Inside Other Loops](044-place-loops-inside-other-loops.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [for loop](https://en.cppreference.com/w/c/language/for)

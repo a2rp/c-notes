@@ -131,3 +131,7 @@ The program prints `Passed: yes` because 72 is greater than or equal to 60.
 
 | [Previous: Update Values with Assignment Operators](026-update-values-with-assignment-operators.md) | [All chapters](../README.md) | [Next: Combine Conditions with Logical Operators](028-combine-conditions-with-logical-operators.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Comparison operators](https://en.cppreference.com/w/c/language/operator_comparison)

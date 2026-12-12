@@ -120,3 +120,7 @@ The body runs once, detects the invalid initial value, simulates a corrected val
 
 | [Previous: Repeat a Task with `while`](040-repeat-a-task-with-while.md) | [All chapters](../README.md) | [Next: Use a Loop for a Practical Process](042-use-a-loop-for-a-practical-process.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [do-while loop](https://en.cppreference.com/w/c/language/do)

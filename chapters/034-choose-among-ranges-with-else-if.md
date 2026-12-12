@@ -142,3 +142,7 @@ The result is `Standard shipping`. The thresholds are tested in ascending order 
 
 | [Previous: Add an Alternative with `else`](033-add-an-alternative-with-else.md) | [All chapters](../README.md) | [Next: Shorten a Simple Choice](035-shorten-a-simple-choice.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [if statement](https://en.cppreference.com/w/c/language/if)

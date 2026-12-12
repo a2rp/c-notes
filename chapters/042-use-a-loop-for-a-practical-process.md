@@ -125,3 +125,7 @@ The loop completes after four pours. The units are part of each variable name, s
 
 | [Previous: Run a Loop Body Before Checking](041-run-a-loop-body-before-checking.md) | [All chapters](../README.md) | [Next: Repeat a Counted Task with `for`](043-repeat-a-counted-task-with-for.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [while loop](https://en.cppreference.com/w/c/language/while)

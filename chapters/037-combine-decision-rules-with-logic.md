@@ -145,3 +145,7 @@ The booking is eligible. The named intermediate value shows the two alternative 
 
 | [Previous: Check a Decision Inside Another Decision](036-check-a-decision-inside-another-decision.md) | [All chapters](../README.md) | [Next: Apply Decisions to Everyday Rules](038-apply-decisions-to-everyday-rules.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Logical operators](https://en.cppreference.com/w/c/language/operator_logical)

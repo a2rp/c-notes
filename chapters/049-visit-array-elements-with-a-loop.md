@@ -144,3 +144,7 @@ The total is 99, the average is about 14.14, and the highest reading is 18. This
 
 | [Previous: Find an Array's Element Count](048-find-an-arrays-element-count.md) | [All chapters](../README.md) | [Next: Use Arrays in Practical Summaries](050-use-arrays-in-practical-summaries.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Array subscripting](https://en.cppreference.com/w/c/language/operator_member_access)

@@ -120,3 +120,7 @@ The warning is printed because 4.5 is less than 5.0. If the available fuel were 
 
 | [Previous: Use Boolean Values in Everyday Logic](031-use-boolean-values-in-everyday-logic.md) | [All chapters](../README.md) | [Next: Add an Alternative with `else`](033-add-an-alternative-with-else.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [if statement](https://en.cppreference.com/w/c/language/if)
