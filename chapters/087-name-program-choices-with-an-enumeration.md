@@ -171,3 +171,7 @@ Calling `order_state_name(ORDER_SHIPPED)` returns the string `"Shipped"`. The fu
 
 | [Previous: Understand Structure Memory Padding](086-understand-structure-memory-padding.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Enumeration types](https://en.cppreference.com/w/c/language/enum)

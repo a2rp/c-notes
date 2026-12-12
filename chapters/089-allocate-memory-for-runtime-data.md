@@ -185,3 +185,7 @@ The caller must verify the pointer, use only indexes below `count`, and call `fr
 
 | [Previous: Manage Memory During a Program](088-manage-memory-during-a-program.md) | [All chapters](../README.md) | [Next: Access Allocated Memory Safely](090-access-allocated-memory-safely.md) |
 | --- | :---: | --- |
+
+## References
+
+- [malloc](https://en.cppreference.com/w/c/memory/malloc)

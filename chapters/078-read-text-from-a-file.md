@@ -156,3 +156,7 @@ For a file containing the five ASCII bytes `Hello`, it prints `Bytes: 5`. Binary
 
 | [Previous: Write Text to a File](077-write-text-to-a-file.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | --- |
+
+## References
+
+- [fgets](https://en.cppreference.com/w/c/io/fgets)

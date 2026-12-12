@@ -130,3 +130,7 @@ For a loan with `due_date.year` set to `2026`, `due_in_year(&loan, 2026)` return
 
 | [Previous: Practice Modeling a Structure](080-practice-modeling-a-structure.md) | [All chapters](../README.md) | [Next: Store Records in an Array of Structures](082-store-records-in-an-array-of-structures.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Structures](https://en.cppreference.com/w/c/language/struct)

@@ -152,3 +152,7 @@ Include `<stdio.h>`, `<stdint.h>`, and `<stdlib.h>`. The function returns failur
 
 | [Previous: Resize an Allocation Carefully](091-resize-an-allocation-carefully.md) | [All chapters](../README.md) | [Next: Store Structures in Dynamic Memory](093-store-structures-in-dynamic-memory.md) |
 | --- | :---: | --- |
+
+## References
+
+- [free](https://en.cppreference.com/w/c/memory/free)

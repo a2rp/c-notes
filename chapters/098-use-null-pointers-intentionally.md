@@ -117,3 +117,7 @@ The caller can pass a valid integer's address to receive the result. Passing `NU
 
 | [Previous: Debug a C Program Step by Step](097-debug-a-c-program-step-by-step.md) | [All chapters](../README.md) | [Next: Report and Handle C Errors](099-report-and-handle-c-errors.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Null pointer constant](https://en.cppreference.com/w/c/language/nullptr)

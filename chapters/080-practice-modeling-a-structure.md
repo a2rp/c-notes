@@ -117,3 +117,7 @@ For a package weighing `2.5` kg, a base cost of `4.00`, and a rate of `1.20` per
 
 | [Previous: Model Related Data with a Structure](079-model-related-data-with-a-structure.md) | [All chapters](../README.md) | [Next: Nest Structures to Describe Related Details](081-nest-structures-to-describe-related-details.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Structures](https://en.cppreference.com/w/c/language/struct)

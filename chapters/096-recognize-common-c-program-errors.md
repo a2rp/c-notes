@@ -109,3 +109,7 @@ Include `<stddef.h>`. Valid indexes are 0, 1, and 2, so `i < 3` visits each elem
 
 | [Previous: Avoid Common Memory Mistakes](095-avoid-common-memory-mistakes.md) | [All chapters](../README.md) | [Next: Debug a C Program Step by Step](097-debug-a-c-program-step-by-step.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C language reference](https://en.cppreference.com/w/c)

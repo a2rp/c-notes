@@ -141,3 +141,7 @@ For `struct Book book = {.title = "C Field Guide", .copies = 4, .price = 12.50};
 
 | [Previous: Read Text from a File](078-read-text-from-a-file.md) | [All chapters](../README.md) | [Next: Practice Modeling a Structure](080-practice-modeling-a-structure.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Structures](https://en.cppreference.com/w/c/language/struct)

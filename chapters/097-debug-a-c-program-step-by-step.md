@@ -107,3 +107,7 @@ Include `<stddef.h>`. Test with a null pointer, a zero count, a first element be
 
 | [Previous: Recognize Common C Program Errors](096-recognize-common-c-program-errors.md) | [All chapters](../README.md) | [Next: Use Null Pointers Intentionally](098-use-null-pointers-intentionally.md) |
 | --- | :---: | --- |
+
+## References
+
+- [GDB documentation](https://sourceware.org/gdb/documentation/)

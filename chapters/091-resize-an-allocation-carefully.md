@@ -147,3 +147,7 @@ The caller must pass a valid pointer-to-pointer and capacity pointer. On failure
 
 | [Previous: Access Allocated Memory Safely](090-access-allocated-memory-safely.md) | [All chapters](../README.md) | [Next: Release Memory When Finished](092-release-memory-when-finished.md) |
 | --- | :---: | --- |
+
+## References
+
+- [realloc](https://en.cppreference.com/w/c/memory/realloc)

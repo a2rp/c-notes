@@ -143,3 +143,7 @@ For `{.kind = VALUE_RATIO, .data.ratio = 0.625}`, the function prints `Ratio: 0.
 
 | [Previous: Access a Structure Through a Pointer](083-access-a-structure-through-a-pointer.md) | [All chapters](../README.md) | [Next: Give Types a Clear Alias with `typedef`](085-give-types-a-clear-alias-with-typedef.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Union types](https://en.cppreference.com/w/c/language/union)

@@ -138,3 +138,7 @@ With a threshold of `30.0` and delta `2.5`, the function sets the member to `32.
 
 | [Previous: Store Records in an Array of Structures](082-store-records-in-an-array-of-structures.md) | [All chapters](../README.md) | [Next: Share Storage with a Union](084-share-storage-with-a-union.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Structure and union member access](https://en.cppreference.com/w/c/language/operator_member_access)

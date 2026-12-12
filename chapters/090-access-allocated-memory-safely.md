@@ -133,3 +133,7 @@ The caller supplies at least `count` initialized integers and a valid result poi
 
 | [Previous: Allocate Memory for Runtime Data](089-allocate-memory-for-runtime-data.md) | [All chapters](../README.md) | [Next: Resize an Allocation Carefully](091-resize-an-allocation-carefully.md) |
 | --- | :---: | --- |
+
+## References
+
+- [malloc and allocated storage](https://en.cppreference.com/w/c/memory/malloc)

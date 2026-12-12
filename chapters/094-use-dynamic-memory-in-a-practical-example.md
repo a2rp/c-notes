@@ -147,3 +147,7 @@ Include the type and helper definitions from this chapter, plus `<stdio.h>`, `<s
 
 | [Previous: Store Structures in Dynamic Memory](093-store-structures-in-dynamic-memory.md) | [All chapters](../README.md) | [Next: Avoid Common Memory Mistakes](095-avoid-common-memory-mistakes.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Dynamic memory management](https://en.cppreference.com/w/c/memory)

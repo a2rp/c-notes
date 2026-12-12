@@ -137,3 +137,7 @@ The program prints the layout chosen by the local implementation. A different pl
 
 | [Previous: Give Types a Clear Alias with `typedef`](085-give-types-a-clear-alias-with-typedef.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Object representation](https://en.cppreference.com/w/c/language/object)

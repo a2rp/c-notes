@@ -128,3 +128,7 @@ Include `<ctype.h>`, `<errno.h>`, and `<stdlib.h>`. The function writes to `*cho
 
 | [Previous: Report and Handle C Errors](099-report-and-handle-c-errors.md) | [All chapters](../README.md) | [Next: Solve Problems with a Clear Process](101-solve-problems-with-a-clear-process.md) |
 | --- | :---: | --- |
+
+## References
+
+- [CERT C input validation](https://wiki.sei.cmu.edu/confluence/display/c/STR31-C.+Guarantee+that+storage+for+strings+has+sufficient+space+for+character+data+and+the+null+terminator)

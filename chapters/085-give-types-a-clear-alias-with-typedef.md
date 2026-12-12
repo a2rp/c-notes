@@ -122,3 +122,7 @@ For `{.morning = 16.5, .evening = 22.0}`, the function returns `5.5`. The aliase
 
 | [Previous: Share Storage with a Union](084-share-storage-with-a-union.md) | [All chapters](../README.md) | [Next: Understand Structure Memory Padding](086-understand-structure-memory-padding.md) |
 | --- | :---: | --- |
+
+## References
+
+- [typedef declaration](https://en.cppreference.com/w/c/language/typedef)

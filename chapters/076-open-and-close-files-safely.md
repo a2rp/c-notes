@@ -143,3 +143,7 @@ The program creates `activity.log` if needed and preserves previous entries. It 
 
 | [Previous: Build Callbacks with Function Pointers](075-build-callbacks-with-function-pointers.md) | [All chapters](../README.md) | [Next: Write Text to a File](077-write-text-to-a-file.md) |
 | --- | :---: | --- |
+
+## References
+
+- [fopen and fclose](https://en.cppreference.com/w/c/io/fopen)

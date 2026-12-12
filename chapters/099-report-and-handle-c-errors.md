@@ -122,3 +122,7 @@ Include `<stdio.h>`, `<stddef.h>`, and `<limits.h>`. The helper checks that the 
 
 | [Previous: Use Null Pointers Intentionally](098-use-null-pointers-intentionally.md) | [All chapters](../README.md) | [Next: Validate User Input Safely](100-validate-user-input-safely.md) |
 | --- | :---: | --- |
+
+## References
+
+- [errno](https://en.cppreference.com/w/c/error/errno)

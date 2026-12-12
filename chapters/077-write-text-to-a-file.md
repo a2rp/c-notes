@@ -131,3 +131,7 @@ For `append_progress("Read chapter", 100)`, it appends `Read chapter: 100%` and 
 
 | [Previous: Open and Close Files Safely](076-open-and-close-files-safely.md) | [All chapters](../README.md) | [Next: Read Text from a File](078-read-text-from-a-file.md) |
 | --- | :---: | --- |
+
+## References
+
+- [fprintf](https://en.cppreference.com/w/c/io/fprintf)

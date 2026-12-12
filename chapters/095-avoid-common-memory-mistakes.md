@@ -145,3 +145,7 @@ Include `<stddef.h>`, `<stdint.h>`, and `<stdlib.h>`. The function preserves the
 
 | [Previous: Use Dynamic Memory in a Practical Example](094-use-dynamic-memory-in-a-practical-example.md) | [All chapters](../README.md) | [Next: Recognize Common C Program Errors](096-recognize-common-c-program-errors.md) |
 | --- | :---: | --- |
+
+## References
+
+- [CERT C dynamic memory rules](https://wiki.sei.cmu.edu/confluence/display/c/MEM31-C.+Free+dynamically+allocated+memory+when+no+longer+needed)

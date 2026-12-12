@@ -102,3 +102,7 @@ The caller checks for `NULL`, uses `*score`, and calls `free(score)` exactly onc
 
 | [Previous: Name Program Choices with an Enumeration](087-name-program-choices-with-an-enumeration.md) | [All chapters](../README.md) | [Next: Allocate Memory for Runtime Data](089-allocate-memory-for-runtime-data.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Dynamic memory management](https://en.cppreference.com/w/c/memory)

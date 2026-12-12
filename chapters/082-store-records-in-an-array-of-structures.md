@@ -142,3 +142,7 @@ For `class_list`, it writes index `1` because the second student has score `92`,
 
 | [Previous: Nest Structures to Describe Related Details](081-nest-structures-to-describe-related-details.md) | [All chapters](../README.md) | [Next: Access a Structure Through a Pointer](083-access-a-structure-through-a-pointer.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Arrays](https://en.cppreference.com/w/c/language/array)

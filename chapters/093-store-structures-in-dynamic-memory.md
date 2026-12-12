@@ -154,3 +154,7 @@ Include `<stdio.h>`, `<stdint.h>`, and `<stdlib.h>`. For arbitrary large `count`
 
 | [Previous: Release Memory When Finished](092-release-memory-when-finished.md) | [All chapters](../README.md) | [Next: Use Dynamic Memory in a Practical Example](094-use-dynamic-memory-in-a-practical-example.md) |
 | --- | :---: | --- |
+
+## References
+
+- [malloc](https://en.cppreference.com/w/c/memory/malloc)
