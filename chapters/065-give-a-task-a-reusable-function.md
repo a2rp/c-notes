@@ -164,3 +164,7 @@ The solved output is `Delivery cost: 18.00`. The calculation lives in one reusab
 
 | [Previous: Point to a Pointer](064-point-to-a-pointer.md) | [All chapters](../README.md) | [Next: Pass Information to a Function](066-pass-information-to-a-function.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Function definitions](https://en.cppreference.com/w/c/language/function_definition)

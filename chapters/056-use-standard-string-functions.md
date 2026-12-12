@@ -145,3 +145,7 @@ The program prints `Display name: Nova`. It computes the required capacity inclu
 
 | [Previous: Write Special Characters in Strings](055-write-special-characters-in-strings.md) | [All chapters](../README.md) | [Next: Classify and Convert Characters](057-classify-and-convert-characters.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [String library](https://en.cppreference.com/w/c/string/byte)

@@ -142,3 +142,7 @@ For `{2, 7, 8, 9, 10}`, start a `size_t even_count` at zero and call `visit_inte
 
 | [Previous: Pass Functions with Function Pointers](074-pass-functions-with-function-pointers.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Function pointers](https://en.cppreference.com/w/c/language/pointer)

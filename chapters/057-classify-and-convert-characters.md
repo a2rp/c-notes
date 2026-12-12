@@ -141,3 +141,7 @@ The result is 11 letters, 3 digits, and 3 spaces. Each classification receives a
 
 | [Previous: Use Standard String Functions](056-use-standard-string-functions.md) | [All chapters](../README.md) | [Next: Store Several Strings in an Array](058-store-several-strings-in-an-array.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [<ctype.h> character handling](https://en.cppreference.com/w/c/string/byte)

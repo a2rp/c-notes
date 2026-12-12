@@ -132,3 +132,7 @@ Team 1 scores 11 points, and Team 2 scores 10. The nested loops visit each team'
 
 | [Previous: Use Arrays in Practical Summaries](050-use-arrays-in-practical-summaries.md) | [All chapters](../README.md) | [Next: Store Text in a Character Array](052-store-text-in-a-character-array.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Multidimensional arrays](https://en.cppreference.com/w/c/language/array)

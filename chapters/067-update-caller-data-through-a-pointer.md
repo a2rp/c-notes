@@ -134,3 +134,7 @@ For `rectangle_metrics(3.0, 5.0, &area, &perimeter)`, the outputs become `15.0` 
 
 | [Previous: Pass Information to a Function](066-pass-information-to-a-function.md) | [All chapters](../README.md) | [Next: Keep Data in the Right Scope](068-keep-data-in-the-right-scope.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Pointer parameters](https://en.cppreference.com/w/c/language/pointer)

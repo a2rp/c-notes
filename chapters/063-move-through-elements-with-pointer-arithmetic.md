@@ -119,3 +119,7 @@ The total is 50. The loop compares against the one-past pointer and dereferences
 
 | [Previous: Connect Pointers to Array Elements](062-connect-pointers-to-array-elements.md) | [All chapters](../README.md) | [Next: Point to a Pointer](064-point-to-a-pointer.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pointer arithmetic](https://en.cppreference.com/w/c/language/operator_arithmetic)

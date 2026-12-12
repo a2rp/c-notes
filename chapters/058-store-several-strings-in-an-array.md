@@ -110,3 +110,7 @@ The program prints four names. Each row has room for 15 visible characters plus 
 
 | [Previous: Classify and Convert Characters](057-classify-and-convert-characters.md) | [All chapters](../README.md) | [Next: Read and Validate User Input](059-read-and-validate-user-input.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Arrays](https://en.cppreference.com/w/c/language/array)

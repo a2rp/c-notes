@@ -143,3 +143,7 @@ The program prints `Largest: 14`. The prototype lets the compiler validate the c
 
 | [Previous: Keep Data in the Right Scope](068-keep-data-in-the-right-scope.md) | [All chapters](../README.md) | [Next: Solve Function Design Challenges](070-solve-function-design-challenges.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Function declarations](https://en.cppreference.com/w/c/language/function_declaration)

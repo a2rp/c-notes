@@ -118,3 +118,7 @@ With `add`, inputs `7` and `5`, and a valid result pointer, it writes `12` and r
 
 | [Previous: Solve Problems with Recursion](073-solve-problems-with-recursion.md) | [All chapters](../README.md) | [Next: Build Callbacks with Function Pointers](075-build-callbacks-with-function-pointers.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Function pointers](https://en.cppreference.com/w/c/language/pointer)

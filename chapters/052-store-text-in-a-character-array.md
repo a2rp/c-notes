@@ -111,3 +111,7 @@ The output is `Label: PON`. The array has room for all three letters and its ter
 
 | [Previous: Arrange Data in a Two-Dimensional Array](051-arrange-data-in-a-two-dimensional-array.md) | [All chapters](../README.md) | [Next: End a C String with the Null Character](053-end-a-c-string-with-the-null-character.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Character strings](https://en.cppreference.com/w/c/language/string_literal)

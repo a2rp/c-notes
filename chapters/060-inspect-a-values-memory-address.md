@@ -92,3 +92,7 @@ The value line always prints 24. The address line prints a platform-specific rep
 
 | [Previous: Read and Validate User Input](059-read-and-validate-user-input.md) | [All chapters](../README.md) | [Next: Store and Use an Address with a Pointer](061-store-and-use-an-address-with-a-pointer.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Address-of operator](https://en.cppreference.com/w/c/language/operator_member_access)

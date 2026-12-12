@@ -87,3 +87,7 @@ static inline int nonnegative(int quantity)
 
 | [Previous: Calculate with Standard Math Functions](071-calculate-with-standard-math-functions.md) | [All chapters](../README.md) | [Next: Solve Problems with Recursion](073-solve-problems-with-recursion.md) |
 | --- | :---: | --- |
+
+## References
+
+- [inline specifier](https://en.cppreference.com/w/c/language/inline)

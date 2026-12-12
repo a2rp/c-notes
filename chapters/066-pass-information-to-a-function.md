@@ -132,3 +132,7 @@ The output is `Items: 13.50` and `Total: 15.50`. The function takes two input va
 
 | [Previous: Give a Task a Reusable Function](065-give-a-task-a-reusable-function.md) | [All chapters](../README.md) | [Next: Update Caller Data Through a Pointer](067-update-caller-data-through-a-pointer.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Function parameters](https://en.cppreference.com/w/c/language/function)

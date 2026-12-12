@@ -116,3 +116,7 @@ For `count_halvings(20)`, the values are `20`, `10`, `5`, `2`, `1`, then `0`; th
 
 | [Previous: Give Small Functions an Inline Hint](072-give-small-functions-an-inline-hint.md) | [All chapters](../README.md) | [Next: Pass Functions with Function Pointers](074-pass-functions-with-function-pointers.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Recursion](https://en.cppreference.com/w/c/language/function)

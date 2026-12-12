@@ -131,3 +131,7 @@ The result is 5. The loop checks each visible character and stops before process
 
 | [Previous: End a C String with the Null Character](053-end-a-c-string-with-the-null-character.md) | [All chapters](../README.md) | [Next: Write Special Characters in Strings](055-write-special-characters-in-strings.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [C strings](https://en.cppreference.com/w/c/string/byte)

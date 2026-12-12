@@ -119,3 +119,7 @@ For points `(1, 2)` and `(4, 6)`, the function returns `5.0`. The input differen
 
 | [Previous: Solve Function Design Challenges](070-solve-function-design-challenges.md) | [All chapters](../README.md) | [Next: Give Small Functions an Inline Hint](072-give-small-functions-an-inline-hint.md) |
 | --- | :---: | --- |
+
+## References
+
+- [<math.h> library](https://en.cppreference.com/w/c/numeric/math)

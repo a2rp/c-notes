@@ -188,3 +188,7 @@ The solution checks line input, conversion, trailing text, conversion range, and
 
 | [Previous: Store Several Strings in an Array](058-store-several-strings-in-an-array.md) | [All chapters](../README.md) | [Next: Inspect a Value's Memory Address](060-inspect-a-values-memory-address.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [scanf](https://en.cppreference.com/w/c/io/fscanf)

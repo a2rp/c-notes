@@ -133,3 +133,7 @@ The visible length is 5 and the array capacity is 16. The array has extra space,
 
 | [Previous: Store Text in a Character Array](052-store-text-in-a-character-array.md) | [All chapters](../README.md) | [Next: Visit String Characters with a Loop](054-visit-string-characters-with-a-loop.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Null-terminated byte strings](https://en.cppreference.com/w/c/string/byte)

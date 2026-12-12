@@ -136,3 +136,7 @@ The result is 23. The returned pointer points into the still-live array in `main
 
 | [Previous: Store and Use an Address with a Pointer](061-store-and-use-an-address-with-a-pointer.md) | [All chapters](../README.md) | [Next: Move Through Elements with Pointer Arithmetic](063-move-through-elements-with-pointer-arithmetic.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pointers and arrays](https://en.cppreference.com/w/c/language/array)

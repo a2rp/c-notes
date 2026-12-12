@@ -140,3 +140,7 @@ The first three calls return `1`, `2`, and `3`. The static object's lifetime spa
 
 | [Previous: Update Caller Data Through a Pointer](067-update-caller-data-through-a-pointer.md) | [All chapters](../README.md) | [Next: Declare a Function Before Calling It](069-declare-a-function-before-calling-it.md) |
 | --- | :---: | --- |
+
+## References
+
+- [Scope](https://en.cppreference.com/w/c/language/scope)

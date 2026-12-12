@@ -127,3 +127,7 @@ The output is `First: 34, second: 12`. The function checks for null pointers bef
 
 | [Previous: Inspect a Value's Memory Address](060-inspect-a-values-memory-address.md) | [All chapters](../README.md) | [Next: Connect Pointers to Array Elements](062-connect-pointers-to-array-elements.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pointer declaration](https://en.cppreference.com/w/c/language/pointer)

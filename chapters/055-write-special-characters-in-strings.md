@@ -121,3 +121,7 @@ The output uses line breaks, escaped quotes, and tabs to separate the receipt fi
 
 | [Previous: Visit String Characters with a Loop](054-visit-string-characters-with-a-loop.md) | [All chapters](../README.md) | [Next: Use Standard String Functions](056-use-standard-string-functions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Escape sequences](https://en.cppreference.com/w/c/language/escape)

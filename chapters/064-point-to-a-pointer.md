@@ -121,3 +121,7 @@ The output is `Selected count: 17`. The address of the caller's pointer is passe
 
 | [Previous: Move Through Elements with Pointer Arithmetic](063-move-through-elements-with-pointer-arithmetic.md) | [All chapters](../README.md) | [All chapters](../README.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Pointer to pointer](https://en.cppreference.com/w/c/language/pointer)

@@ -131,3 +131,7 @@ For `{65, 80, 92, 79}` with minimum `80`, it returns `2`. With count zero, it re
 
 | [Previous: Declare a Function Before Calling It](069-declare-a-function-before-calling-it.md) | [All chapters](../README.md) | [Next: Calculate with Standard Math Functions](071-calculate-with-standard-math-functions.md) |
 | --- | :---: | --- |
+
+## References
+
+- [C function declarations and definitions](https://en.cppreference.com/w/c/language/functions)
